@@ -5,38 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Arya Khanal — Frontend Developer</title>
   <meta name="description" content="Portfolio of Arya Khanal — Frontend Developer &amp; BSc (Hons) IT student in Kathmandu, Nepal.">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/home.css">
 </head>
 <body>
-  <div id="dot"></div>
-
-  <div id="ld">
-    <div class="mono">Arya Khanal — Portfolio 2026</div>
-    <div class="n"><span id="c">0</span>%</div>
-  </div>
-
   <nav class="site-nav">
-    <a class="lg" href="index.html">Arya Khanal<sup style="font-size:10px">®</sup></a>
-    <span class="mono clock-pill" id="clk">Kathmandu</span>
-    <div class="nav-right">
-      <div class="lk mono">
-        <a class="active" href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+    <div class="site-nav-inner">
+      <a class="lg" href="index.html">Arya Khanal</a>
+      <span class="mono clock-pill" id="clk">Kathmandu</span>
+      <div class="nav-right">
+        <div class="lk">
+          <a class="active" href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
+        <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
-      <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
-      <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
     </div>
   </nav>
 
   <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
     <div class="nav-drawer-head">
       <span class="mono">Navigation</span>
-      <button class="nav-drawer-close mono" type="button" id="menu-close">Close</button>
+      <button class="nav-drawer-close" type="button" id="menu-close">Close</button>
     </div>
     <div class="nav-drawer-links">
       <a class="active" href="index.html">Home</a>
@@ -45,149 +40,162 @@
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
-    <div class="mono" style="opacity:.7">Kathmandu, Nepal · mymailarya0@gmail.com</div>
+    <div class="mono" style="color:var(--mute)">Kathmandu, Nepal · mymailarya0@gmail.com</div>
   </div>
 
-  <section id="home">
-    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
-      <defs>
-        <path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
-      </defs>
-      <text>
-        <textPath href="#cp" textLength="268" lengthAdjust="spacing">OPEN TO WORK ✦ OPEN TO WORK ✦ </textPath>
-      </text>
-      <circle cx="60" cy="60" r="5" fill="currentColor" />
-    </svg>
-
+  <header class="hero">
     <div class="wrap">
-      <h1 aria-label="Arya Khanal"><span class="l">Arya</span><span class="l">Khanal</span></h1>
-      <div class="hb">
+      <div class="hero-grid">
         <div>
-          <p class="lead">Frontend developer &amp; BSc IT student in Kathmandu. I build responsive websites with React and Tailwind, and I’m growing into full stack.</p>
-          <a class="btn p" href="projects.html">See my projects</a>
-          <a class="btn" href="contact.html">Get in touch</a>
-        </div>
-        <div class="scene">
-          <div class="cd" id="cd">
-            <div class="fc f">
-              <div class="t">
-                <span class="mono">Portfolio — 2026</span>
-                <span class="ak">AK</span>
-              </div>
-              <div>
-                <div class="nm">Arya Khanal</div>
-                <div class="mono" style="opacity:.7;margin-top:6px">Frontend Developer · Nepal</div>
-              </div>
-            </div>
-            <div class="fc b">
-              <span class="mono" style="color:var(--mute)">Let’s talk</span>
-              <div>
-                mymailarya0@gmail.com<br>
-                +977 9703244869<br>
-                github.com/I-Arya-k<br>
-                Kathmandu, Nepal
-              </div>
-            </div>
+          <span class="mono eyebrow">Frontend Developer · Kathmandu, Nepal</span>
+          <h1>Hi, I’m <em>Arya Khanal</em>.</h1>
+          <p class="lead">I’m a BSc (Hons) IT student at Lord Buddha Education Foundation building clean, responsive websites with HTML, CSS, JavaScript, React, and Tailwind—while growing into full-stack development.</p>
+          <div>
+            <a class="btn p" href="projects.html">Browse projects →</a>
+            <a class="btn" href="contact.html">Get in touch</a>
           </div>
-          <div class="hint mono">↻ move · click to flip</div>
         </div>
+
+        <aside class="hero-card" aria-label="Quick profile card">
+          <div class="hero-card-head">
+            <span class="mono" style="color:var(--mute)">Profile</span>
+            <span class="status-dot mono">Open to work</span>
+          </div>
+          <ul class="hero-card-list">
+            <li><span>Role</span><strong>Frontend Developer</strong></li>
+            <li><span>Education</span><strong>BSc (Hons) IT · 2027</strong></li>
+            <li><span>Location</span><strong>Kathmandu, Nepal</strong></li>
+            <li><span>Email</span><a href="mailto:mymailarya0@gmail.com">mymailarya0@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/I-Arya-k" target="_blank" rel="noopener">github.com/I-Arya-k ↗</a></li>
+          </ul>
+        </aside>
       </div>
     </div>
-  </section>
+  </header>
 
-  <div class="mq inv"><div id="mq"></div></div>
-
-  <section id="about">
+  <section id="about" class="inv">
     <div class="wrap">
-      <div class="hd mono"><span>(01) About</span><a href="about.html" style="text-decoration:none">Read full story ↗</a></div>
-      <p class="big rv">I’m a BSc (Hons) IT student at <em>Lord Buddha Education Foundation</em> who builds responsive websites with HTML, CSS, JavaScript and React. I use AI tools to move faster while I learn the backend, and I’m aiming for <em>full stack</em>.</p>
-      <div class="stats rv">
+      <div class="hd mono"><span>01 · About</span><a href="about.html" style="text-decoration:none">Read full story ↗</a></div>
+      <p class="lead-serif">I focus on clear typography, readable layouts, and responsive frontend craft—using AI tools to move faster while learning how the backend fits together.</p>
+      <div class="stats">
         <div><b>4</b><span>Projects built</span></div>
         <div><b>2</b><span>Client websites</span></div>
-        <div><b>9</b><span>Technologies</span></div>
-        <div><b>2027</b><span>Graduating</span></div>
+        <div><b>9</b><span>Core technologies</span></div>
+        <div><b>2027</b><span>Graduating year</span></div>
       </div>
-      <div class="section-foot rv">
-        <span class="mono" style="color:var(--mute)">BSc (Hons) IT · Lord Buddha Education Foundation</span>
+      <div class="section-foot">
+        <span class="mono" style="color:var(--mute)">Lord Buddha Education Foundation (LBEF)</span>
         <a class="btn" href="about.html">About &amp; journey →</a>
       </div>
     </div>
   </section>
 
-  <section id="work" class="inv">
+  <section id="work">
     <div class="wrap">
-      <div class="hd mono"><span>(02) Selected work</span><span>Click a project for details</span></div>
-      <div class="list">
-        <a class="proj rv" href="projects/shangri-la-globe-travels.html" data-t="Shangri-La Globe Travels" data-d="Multi-page travel agency website with tour packages, services and galleries. Frontend and layouts by me, with AI-assisted help for the content panel and upload features." data-s="HTML · CSS · JS · PHP (AI-assisted) — in progress">
-          <span class="mono">01</span>
-          <h3>Shangri-La Globe Travels</h3>
-          <span class="proj-meta mono"><span>2025 · Client</span><span class="proj-arrow">↗</span></span>
-          <p>Travel agency website with tour packages and galleries. Frontend by me, AI-assisted backend.</p>
+      <div class="hd mono"><span>02 · Selected Work</span><a href="projects.html" style="text-decoration:none">All 4 projects ↗</a></div>
+      <div class="work-grid">
+        <a class="work-card" href="projects/shangri-la-globe-travels.html">
+          <div>
+            <div class="work-card-meta">
+              <span class="mono" style="color:var(--mute)">01 · 2025</span>
+              <span class="work-badge">Client · In Progress</span>
+            </div>
+            <h3>Shangri-La Globe Travels</h3>
+            <p>Multi-page travel agency website featuring tour packages, travel services, and galleries. Responsive frontend built by me, with AI-assisted PHP content management.</p>
+          </div>
+          <div class="work-card-foot">
+            <span>HTML · CSS · JS · PHP</span>
+            <strong>Read case study →</strong>
+          </div>
         </a>
 
-        <a class="proj rv" href="projects/aabha-group.html" data-t="Aabha Group Pvt. Ltd." data-d="Corporate site for media, advertising, IT hardware and consultancy divisions. Responsive layouts and interactive frontend components, with AI-assisted admin and uploads." data-s="HTML · CSS · JS · PHP (AI-assisted) — in progress">
-          <span class="mono">02</span>
-          <h3>Aabha Group Pvt. Ltd.</h3>
-          <span class="proj-meta mono"><span>2025 · Client</span><span class="proj-arrow">↗</span></span>
-          <p>Corporate website with responsive layouts and interactive components.</p>
+        <a class="work-card" href="projects/aabha-group.html">
+          <div>
+            <div class="work-card-meta">
+              <span class="mono" style="color:var(--mute)">02 · 2025</span>
+              <span class="work-badge">Client · In Progress</span>
+            </div>
+            <h3>Aabha Group Pvt. Ltd.</h3>
+            <p>Corporate website covering media, advertising, IT hardware, and consultancy divisions with responsive layouts, interactive components, and AI-assisted admin uploads.</p>
+          </div>
+          <div class="work-card-foot">
+            <span>HTML · CSS · JS · PHP</span>
+            <strong>Read case study →</strong>
+          </div>
         </a>
 
-        <a class="proj rv" href="projects/edunexus.html" data-t="EduNexus" data-d="Academic learning management system with course browsing, enrollment, lessons and quizzes, plus role-based access. Built with AI assistance as a learning project." data-s="ASP.NET Core MVC · C# · SQLite">
-          <span class="mono">03</span>
-          <h3>EduNexus</h3>
-          <span class="proj-meta mono"><span>Academic</span><span class="proj-arrow">↗</span></span>
-          <p>Learning management system with courses, lessons and quizzes.</p>
+        <a class="work-card" href="projects/edunexus.html">
+          <div>
+            <div class="work-card-meta">
+              <span class="mono" style="color:var(--mute)">03 · Academic</span>
+              <span class="work-badge">Academic LMS</span>
+            </div>
+            <h3>EduNexus</h3>
+            <p>Academic learning management system supporting course browsing, enrollment, lessons, quizzes, and role-based access, built with AI assistance as a learning project.</p>
+          </div>
+          <div class="work-card-foot">
+            <span>ASP.NET Core MVC · C# · SQLite</span>
+            <strong>Read case study →</strong>
+          </div>
         </a>
 
-        <a class="proj rv" href="projects/creative-nexus-club.html" data-t="Creative Nexus Club" data-d="Multi-page website for discovering clubs, activities and creative experiences in Nepal, with interactive components and responsive layouts." data-s="HTML · CSS · JS">
-          <span class="mono">04</span>
-          <h3>Creative Nexus Club</h3>
-          <span class="proj-meta mono"><span>Academic</span><span class="proj-arrow">↗</span></span>
-          <p>Website to discover clubs and creative activities in Nepal.</p>
+        <a class="work-card" href="projects/creative-nexus-club.html">
+          <div>
+            <div class="work-card-meta">
+              <span class="mono" style="color:var(--mute)">04 · Academic</span>
+              <span class="work-badge">Academic Frontend</span>
+            </div>
+            <h3>Creative Nexus Club</h3>
+            <p>Multi-page website for discovering clubs, activities, and creative experiences across Nepal with clean navigation and mobile-first responsive layouts.</p>
+          </div>
+          <div class="work-card-foot">
+            <span>HTML · CSS · JavaScript</span>
+            <strong>Read case study →</strong>
+          </div>
         </a>
       </div>
 
-      <div class="section-foot rv">
-        <span class="mono" style="opacity:.7">4 documented builds · client &amp; academic</span>
+      <div class="section-foot">
+        <span class="mono" style="color:var(--mute)">4 documented projects · client &amp; academic</span>
         <a class="btn p" href="projects.html">Explore all projects →</a>
       </div>
     </div>
   </section>
 
-  <section id="skills">
+  <section id="skills" class="inv">
     <div class="wrap">
-      <div class="hd mono"><span>(03) Toolbox</span><a href="skills.html" style="text-decoration:none">Full breakdown ↗</a></div>
-      <div class="skl rv">
+      <div class="hd mono"><span>03 · Toolbox</span><a href="skills.html" style="text-decoration:none">Full breakdown ↗</a></div>
+      <div class="skl">
         <div><h3>Frontend</h3><p>HTML5, CSS3, JavaScript (ES6+), React.js, Next.js (basic), Tailwind CSS</p></div>
         <div><h3>Languages</h3><p>Python, R, Java</p></div>
-        <div><h3>Database</h3><p>MySQL (basic)</p></div>
+        <div><h3>Database</h3><p>MySQL (basic), SQLite</p></div>
         <div><h3>Backend (learning)</h3><p>PHP (basic), Node.js (basic), REST APIs</p></div>
         <div><h3>AI tools</h3><p>ChatGPT, Gemini, Claude, Google AI Studio</p></div>
         <div><h3>Design</h3><p>Responsive web design, UI/UX design</p></div>
       </div>
-      <div class="section-foot rv">
+      <div class="section-foot">
         <span class="mono" style="color:var(--mute)">Frontend core · Growing into full stack</span>
         <a class="btn" href="skills.html">View detailed skills →</a>
       </div>
     </div>
   </section>
 
-  <section class="inv">
+  <section>
     <div class="wrap">
-      <div class="hd mono"><span>(04) Journey</span><a href="about.html#journey" style="text-decoration:none">Full timeline ↗</a></div>
-      <div class="rv">
+      <div class="hd mono"><span>04 · Journey</span><a href="about.html#journey" style="text-decoration:none">Full timeline ↗</a></div>
+      <div>
         <div class="xp">
-          <span class="mono">Now</span>
+          <span class="mono" style="color:var(--mute)">Now</span>
           <h3>Web Developer · Client Projects</h3>
           <p>Building the frontend for the <a class="inline-link" href="projects/shangri-la-globe-travels.html">Shangri-La Globe Travels</a> and <a class="inline-link" href="projects/aabha-group.html">Aabha Group</a> websites, using AI-assisted tools for backend features while learning how they work.</p>
         </div>
         <div class="xp">
-          <span class="mono">Expected 2027</span>
+          <span class="mono" style="color:var(--mute)">Expected 2027</span>
           <h3>BSc (Hons) Information Technology</h3>
           <p>Lord Buddha Education Foundation (LBEF), Kathmandu, Nepal.</p>
         </div>
         <div class="xp">
-          <span class="mono">Completed 2024</span>
+          <span class="mono" style="color:var(--mute)">Completed 2024</span>
           <h3>Higher Secondary (+2)</h3>
           <p>National Creative Co-Educational School, Kathmandu, Nepal.</p>
         </div>
@@ -195,12 +203,12 @@
     </div>
   </section>
 
-  <section id="contact">
+  <section id="contact" class="inv">
     <div class="wrap">
-      <div class="hd mono"><span>(05) Contact</span><span id="clk2">Kathmandu</span></div>
-      <p class="big rv" style="margin-bottom:40px">Have a project, internship or idea?<br><em>Let’s talk.</em></p>
-      <a class="em rv" href="mailto:mymailarya0@gmail.com">mymailarya0@gmail.com</a>
-      <div class="cl mono rv">
+      <div class="hd mono"><span>05 · Contact</span><span id="clk2">Kathmandu</span></div>
+      <p class="lead-serif" style="margin-bottom:24px">Have a project, internship, or idea in mind? <em>Let’s talk.</em></p>
+      <a class="em" href="mailto:mymailarya0@gmail.com">mymailarya0@gmail.com</a>
+      <div class="cl">
         <a href="tel:+9779703244869">+977 9703244869</a>
         <a href="https://github.com/I-Arya-k" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/arya-khanal" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -210,8 +218,8 @@
     </div>
   </section>
 
-  <footer class="inv">
-    <div class="wrap mono">
+  <footer>
+    <div class="wrap mono" style="text-transform:none;letter-spacing:0">
       <span>© 2026 Arya Khanal</span>
       <div class="footer-links">
         <a href="index.html">Home</a>
@@ -220,19 +228,10 @@
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </div>
-      <a href="#home" style="text-decoration:none">Back to top ↑</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none;color:var(--mute)">Back to top ↑</a>
     </div>
   </footer>
 
-  <div id="pv">
-    <span class="mono" style="color:var(--mute)">Project</span>
-    <h4></h4>
-    <p></p>
-    <span class="mono"></span>
-  </div>
-  <a id="hire" href="contact.html">Hire me →</a>
-
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/home.js"></script>
 </body>
 </html>

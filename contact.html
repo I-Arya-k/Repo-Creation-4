@@ -5,33 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Contact — Arya Khanal</title>
   <meta name="description" content="Contact Arya Khanal for frontend development projects, internships, or collaboration.">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/pages.css">
 </head>
 <body>
-  <div id="dot"></div>
-
   <nav class="site-nav">
-    <a class="lg" href="index.html">Arya Khanal<sup style="font-size:10px">®</sup></a>
-    <span class="mono clock-pill" id="clk">Kathmandu</span>
-    <div class="nav-right">
-      <div class="lk mono">
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills</a>
-        <a href="about.html">About</a>
-        <a class="active" href="contact.html">Contact</a>
+    <div class="site-nav-inner">
+      <a class="lg" href="index.html">Arya Khanal</a>
+      <span class="mono clock-pill" id="clk">Kathmandu</span>
+      <div class="nav-right">
+        <div class="lk">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="about.html">About</a>
+          <a class="active" href="contact.html">Contact</a>
+        </div>
+        <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
+        <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
-      <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
-      <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
     </div>
   </nav>
 
   <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
     <div class="nav-drawer-head">
       <span class="mono">Navigation</span>
-      <button class="nav-drawer-close mono" type="button" id="menu-close">Close</button>
+      <button class="nav-drawer-close" type="button" id="menu-close">Close</button>
     </div>
     <div class="nav-drawer-links">
       <a href="index.html">Home</a>
@@ -40,7 +40,7 @@
       <a href="about.html">About</a>
       <a class="active" href="contact.html">Contact</a>
     </div>
-    <div class="mono" style="opacity:.7">Kathmandu, Nepal · mymailarya0@gmail.com</div>
+    <div class="mono" style="color:var(--mute)">Kathmandu, Nepal · mymailarya0@gmail.com</div>
   </div>
 
   <header class="page-hero">
@@ -58,10 +58,10 @@
   <section>
     <div class="wrap">
       <div class="contact-grid">
-        <div class="rv">
-          <div class="hd mono" style="margin-bottom:32px"><span>Direct Channels</span><span id="clk2">Kathmandu</span></div>
-          <a class="em" style="font-size:clamp(24px,4vw,52px);margin-bottom:22px" href="mailto:mymailarya0@gmail.com">mymailarya0@gmail.com</a>
-          <div style="margin-bottom:34px">
+        <div>
+          <div class="hd mono" style="margin-bottom:24px"><span>Direct Channels</span><span id="clk2">Kathmandu</span></div>
+          <a class="em" style="margin-bottom:16px" href="mailto:mymailarya0@gmail.com">mymailarya0@gmail.com</a>
+          <div style="margin-bottom:28px">
             <button class="copy-btn" type="button" id="copy-email">Copy email</button>
           </div>
 
@@ -95,14 +95,15 @@
               </div>
             </li>
           </ul>
-          <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:10px">
+
+          <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px">
             <a class="btn sm" href="projects.html">View projects →</a>
             <a class="btn sm" href="skills.html">View skills →</a>
             <a class="btn sm" href="about.html">About me →</a>
           </div>
         </div>
 
-        <form class="contact-form rv" id="contact-form" novalidate>
+        <form class="contact-form" id="contact-form" novalidate>
           <span class="mono" style="color:var(--mute)">Compose a message</span>
           <div class="field">
             <label class="mono" for="c-name">Your Name</label>
@@ -134,8 +135,8 @@
     </div>
   </section>
 
-  <footer class="inv">
-    <div class="wrap mono">
+  <footer>
+    <div class="wrap mono" style="text-transform:none;letter-spacing:0">
       <span>© 2026 Arya Khanal</span>
       <div class="footer-links">
         <a href="index.html">Home</a>
@@ -144,7 +145,7 @@
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </div>
-      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none">Back to top ↑</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none;color:var(--mute)">Back to top ↑</a>
     </div>
   </footer>
 

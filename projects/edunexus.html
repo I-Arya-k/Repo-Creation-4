@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>EduNexus — Arya Khanal</title>
   <meta name="description" content="Project case study: EduNexus learning management system built with ASP.NET Core MVC, C#, and SQLite.">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/pages.css">
 </head>
 <body>
   <nav class="site-nav">
     <div class="site-nav-inner">
-      <a class="lg" href="../index.html"><span class="lg-stamp">AK</span><span>Arya Khanal</span></a>
+      <a class="lg" href="../index.html">Arya Khanal<sup style="font-size:10px">®</sup></a>
       <span class="mono clock-pill" id="clk">Kathmandu</span>
       <div class="nav-right">
         <div class="lk">
@@ -30,7 +30,7 @@
 
   <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
     <div class="nav-drawer-head">
-      <span class="mono">Index</span>
+      <span class="mono">Navigation</span>
       <button class="nav-drawer-close" type="button" id="menu-close">Close</button>
     </div>
     <div class="nav-drawer-links">
@@ -78,37 +78,18 @@
 
   <section>
     <div class="wrap">
-      <div class="case-banner">
-        <div class="case-banner-copy">
-          <span class="mono" style="color:var(--accent);display:block;margin-bottom:8px">Folio 03 · Learning Management System</span>
+      <div class="case-summary-band">
+        <div>
+          <span class="mono" style="color:var(--accent);display:block;margin-bottom:8px">Project 03 · Learning Management System</span>
           <h2>Exploring full-stack MVC architecture with courses, lessons, and quizzes.</h2>
           <p>Built as an academic learning project with AI assistance to understand server-rendered MVC routing, relational data models in SQLite, and role-based permissions.</p>
         </div>
-        <div class="case-banner-demo">
-          <div class="live-preview">
-            <div class="live-preview-head mono">
-              <span>LMS Modules</span>
-              <span style="color:var(--mute)">Interactive</span>
-            </div>
-            <div class="live-preview-tabs">
-              <button class="lp-tab active" type="button" data-tab-target="en-1">Courses</button>
-              <button class="lp-tab" type="button" data-tab-target="en-2">Lessons &amp; Quizzes</button>
-              <button class="lp-tab" type="button" data-tab-target="en-3">Role Access</button>
-            </div>
-            <div class="lp-body" data-tab-pane="en-1">
-              <div><strong>Course Browsing &amp; Enrollment</strong><p style="margin-top:6px">Learners browse courses and enroll through server-rendered MVC views.</p></div>
-              <div class="lp-items"><span>Course catalog</span><span>Enrollment</span><span>MVC views</span></div>
-            </div>
-            <div class="lp-body" data-tab-pane="en-2" style="display:none">
-              <div><strong>Structured Lessons &amp; Quizzes</strong><p style="margin-top:6px">Step-by-step lesson pages paired with quiz assessments saved in SQLite.</p></div>
-              <div class="lp-items"><span>Lesson modules</span><span>Quiz engine</span><span>SQLite DB</span></div>
-            </div>
-            <div class="lp-body" data-tab-pane="en-3" style="display:none">
-              <div><strong>Role-Based Access Control</strong><p style="margin-top:6px">Separates student learning actions from administrative management routes.</p></div>
-              <div class="lp-items"><span>ASP.NET Core MVC</span><span>C# controllers</span><span>Role auth</span></div>
-            </div>
-          </div>
-        </div>
+        <ul class="case-highlights">
+          <li><span>Course Catalog &amp; Enrollment</span><strong>MVC Views</strong></li>
+          <li><span>Lessons &amp; Quizzes</span><strong>C# Controllers</strong></li>
+          <li><span>Role-Based Access</span><strong>Auth &amp; Roles</strong></li>
+          <li><span>Persistent Storage</span><strong>SQLite Database</strong></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -118,7 +99,7 @@
       <div class="two-col">
         <div>
           <span class="mono" style="color:var(--accent);display:block;margin-bottom:10px">Overview &amp; Scope</span>
-          <h2 class="lead-serif">Stepping beyond static UI into <em>databases &amp; roles</em>.</h2>
+          <h2 class="big">Stepping beyond static UI into <em>databases &amp; roles</em>.</h2>
         </div>
         <div class="editorial-copy">
           <p>EduNexus was created as an academic project to practice building a complete learning management workflow rather than isolated UI screens. Learners can browse available courses, enroll, work through lessons, and complete quizzes.</p>
@@ -130,7 +111,7 @@
 
   <section class="inv">
     <div class="wrap">
-      <div class="folio-head mono"><span>System Features</span><span>Core Capabilities</span></div>
+      <div class="hd mono"><span>System Features</span><span>Core Capabilities</span></div>
       <div class="two-col-even">
         <div class="panel-box">
           <h3>Learning Workflow</h3>
@@ -154,7 +135,7 @@
 
   <section>
     <div class="wrap">
-      <div class="folio-head mono"><span>Continue Exploring</span><a href="../projects.html" style="text-decoration:none">All projects ↗</a></div>
+      <div class="hd mono"><span>Continue Exploring</span><a href="../projects.html" style="text-decoration:none">All projects ↗</a></div>
       <div class="project-switcher" aria-label="Switch project">
         <a href="shangri-la-globe-travels.html">01 · Shangri-La Globe Travels</a>
         <a href="aabha-group.html">02 · Aabha Group</a>
@@ -179,7 +160,7 @@
     </div>
   </section>
 
-  <footer>
+  <footer class="inv">
     <div class="wrap mono" style="text-transform:none;letter-spacing:0">
       <span>© 2026 Arya Khanal</span>
       <div class="footer-links">
@@ -189,11 +170,10 @@
         <a href="../about.html">About</a>
         <a href="../contact.html">Contact</a>
       </div>
-      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none;color:var(--mute)">Back to top ↑</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none">Back to top ↑</a>
     </div>
   </footer>
 
   <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/pages.js"></script>
 </body>
 </html>

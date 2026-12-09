@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Khanal Portfolio — Subpages (Projects Filter, Interactive Previews, Form)
+   Arya Khanal Portfolio — Subpages (Projects Filter & Contact Form)
    ========================================================================== */
 
 (function () {
@@ -7,10 +7,10 @@
 
   /* Projects Category Filter */
   var filterBtns = document.querySelectorAll("[data-filter]");
-  var spreads = document.querySelectorAll(".proj-spread[data-category]");
+  var cards = document.querySelectorAll(".proj-card[data-category]");
   var countEl = document.getElementById("proj-count");
 
-  if (filterBtns.length && spreads.length) {
+  if (filterBtns.length && cards.length) {
     filterBtns.forEach(function (btn) {
       btn.addEventListener("click", function () {
         var filter = btn.getAttribute("data-filter");
@@ -19,7 +19,7 @@
         });
 
         var shown = 0;
-        spreads.forEach(function (card) {
+        cards.forEach(function (card) {
           var cats = (card.getAttribute("data-category") || "").split(" ");
           var match = filter === "all" || cats.indexOf(filter) !== -1;
           card.classList.toggle("is-hidden", !match);
@@ -27,30 +27,11 @@
         });
 
         if (countEl) {
-          countEl.textContent = "Showing " + shown + " of " + spreads.length + " projects";
+          countEl.textContent = "Showing " + shown + " of " + cards.length + " projects";
         }
       });
     });
   }
-
-  /* Interactive Live Preview Tabs on Projects & Case Study Pages */
-  document.querySelectorAll(".live-preview").forEach(function (box) {
-    var tabs = box.querySelectorAll("[data-tab-target]");
-    var panels = box.querySelectorAll("[data-tab-pane]");
-    if (!tabs.length || !panels.length) return;
-
-    tabs.forEach(function (tab) {
-      tab.addEventListener("click", function () {
-        var target = tab.getAttribute("data-tab-target");
-        tabs.forEach(function (t) {
-          t.classList.toggle("active", t === tab);
-        });
-        panels.forEach(function (p) {
-          p.style.display = p.getAttribute("data-tab-pane") === target ? "flex" : "none";
-        });
-      });
-    });
-  });
 
   /* Copy Email Helper */
   var copyBtn = document.getElementById("copy-email");

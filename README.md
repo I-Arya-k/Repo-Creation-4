@@ -6,21 +6,21 @@ Multi-page personal portfolio website for Arya Khanal, a Frontend Developer and 
 
 ```text
 Personal Portfolio/
-├── index.html                          # Landing page with loader, 3D silver/black card, chapter rail, interactive project stage
-├── projects.html                       # Magazine-style alternating project spreads with category filters and interactive tabs
-├── about.html                          # Profile, principles, hairline ledger stats, and education/experience timeline
-├── skills.html                         # Skills matrix with proficiency tiers and direct project links
+├── index.html                          # Landing page with loader, 3D silver/black card, about, projects, toolbox, journey
+├── projects.html                       # Filterable overview of all client and academic projects
+├── about.html                          # Profile, principles, stats, and education/experience timeline
+├── skills.html                         # Detailed breakdown of frontend, backend, languages, design, and AI tools
 ├── contact.html                        # Direct contact channels, copy-email button, and interactive email composer
 ├── README.md                           # Project documentation
 ├── assets/
 │   ├── css/
-│   │   ├── base.css                    # Warm alabaster, Prussian teal-slate, and seafoam palette; typography, masthead, live previews
-│   │   ├── home.css                    # Preloader curtain, chapter rail, focus lens, 3D silver/black card, stage, stack highlighter
-│   │   └── pages.css                   # Subpage heroes, alternating project spreads, case study banners, skill matrix, contact form
+│   │   ├── base.css                    # Warm cream, soft charcoal, and champagne-amber palette; typography, nav, footer
+│   │   ├── home.css                    # Preloader curtain, hero, 3D silver/black card, project list, toolbox, journey
+│   │   └── pages.css                   # Subpage heroes, project filters, case study layouts, timeline, contact form
 │   └── js/
 │       ├── main.js                     # Theme switcher, Kathmandu NPT clock, and mobile menu drawer
-│       ├── home.js                     # Loader curtain, 3D card tilt and flip, focus lens, chapter rail, live project stage
-│       └── pages.js                    # Project category filtering, interactive preview tabs, copy-email helper, mailto composer
+│       ├── home.js                     # Loader curtain and 3D silver/black card tilt and flip
+│       └── pages.js                    # Project category filtering, copy-email helper, and mailto form composer
 └── projects/
     ├── shangri-la-globe-travels.html   # Case study: Shangri-La Globe Travels (Client Website)
     ├── aabha-group.html                # Case study: Aabha Group Pvt. Ltd. (Client Website)
@@ -30,23 +30,20 @@ Personal Portfolio/
 
 ## Design Highlights
 
-- **Calm Editorial Palette**: Warm alabaster (`#f1efe9`), deep Prussian teal-slate (`#152226`), and muted teal (`#256d6b`) in light mode, paired with velvet midnight teal (`#0e181b`) and seafoam (`#68b0ab`) in dark mode.
-- **Reading-First Typography**: `Newsreader` for headings, `Plus Jakarta Sans` (`16.5px / 1.7` line height) for body copy, and `IBM Plex Mono` for compact technical labels.
-- **Interactive Frontend Craft**:
-  - Loading curtain with hairline progress rule and serif numeral counter on `index.html`.
-  - 3D pointer-tilting and click-to-flip business card with a brushed silver front and matte black back.
-  - Sticky right-side chapter rail (`00` to `05`) tracking scroll position on desktop.
-  - Tactile Hero Focus Lens switcher (`Frontend`, `Client Builds`, `Full-Stack Study`).
-  - Interactive Project Feature Previews grounded in the actual sections of each project (packages, divisions, LMS modules, club discovery) across `index.html`, `projects.html`, and `projects/*.html`.
-  - Interactive Stack Highlighter on `index.html` and proficiency tier matrix on `skills.html`.
+- **Warm Cream & Soft Charcoal Palette**: Soft warm cream (`#faf7f2`), charcoal ink (`#262320`), warm espresso contrast bands (`#24211e`), and champagne-amber accents (`#b38856` / `#cfa978`) across light and dark modes.
+- **Readable Editorial Typography**: `Fraunces` for headings at comfortable reading scale, paired with `Plus Jakarta Sans` (`16.5px / 1.7` line height) for body copy.
+- **Interactive Details**:
+  - Loading curtain (`#ld`) with percentage counter on `index.html`.
+  - 3D pointer-tilting and click-to-flip business card (`#cd`) with a brushed silver front and sleek black back.
+  - Persistent light/dark theme switcher and live Kathmandu (NPT) clock.
 
 ## Pages Overview
 
-- **Home (`index.html`)**: Combines the loader, 3D silver/black card, Focus Lens hero, About ledger, interactive Split-Pane Project Stage, filterable toolbox grid, journey table, and contact band.
-- **Projects (`projects.html`)**: Alternating magazine spreads (`All`, `Client Work`, `Academic`, `In Progress`) with interactive feature previews linking to each case study in `projects/`.
-- **Individual Project Pages (`projects/*.html`)**: Dedicated case study pages detailing project scope, role, deliverables, interactive feature tabs, tech stack, learnings, and project switcher navigation.
+- **Home (`index.html`)**: Preserves the original editorial flow with the loader, 3D silver/black card, About section, always-readable Selected Work rows linking directly to each project page, 3-column Toolbox, Journey timeline, and Contact section.
+- **Projects (`projects.html`)**: Filterable overview (`All`, `Client Work`, `Academic`, `In Progress`) linking to each case study inside `projects/`.
+- **Individual Project Pages (`projects/*.html`)**: Dedicated case study pages detailing project scope, role, deliverables, tech stack, learnings, and project switcher navigation.
 - **About (`about.html`)**: Covers personal background, principles, and education/client timeline.
-- **Skills (`skills.html`)**: Organizes technical skills by tier (`Core`, `Working`, `Basic`, `Learning`, `Academic`) and links directly to the projects where each skill is used.
+- **Skills (`skills.html`)**: Organizes technical skills across Frontend, Backend and Database, Languages, and Design and AI Workflow with links to the projects where they are used.
 - **Contact (`contact.html`)**: Provides direct email, phone, GitHub, LinkedIn, live Kathmandu time (NPT), and a form that composes a pre-filled `mailto:` message.
 
 ## Running Locally

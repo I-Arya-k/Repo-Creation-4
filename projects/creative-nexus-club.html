@@ -84,18 +84,30 @@
           <h2>Connecting people with clubs and creative activities in Nepal.</h2>
           <p>A pure frontend multi-page build focused on clean visual hierarchy, intuitive browsing across activity categories, and smooth responsive behavior on every screen size.</p>
         </div>
-        <div class="cover-plate" aria-hidden="true">
-          <svg viewBox="0 0 400 220" fill="none">
-            <circle cx="200" cy="110" r="72" stroke="currentColor" stroke-opacity="0.18"/>
-            <circle cx="200" cy="110" r="42" stroke="var(--accent)" stroke-opacity="0.6"/>
-            <circle cx="272" cy="110" r="5" fill="var(--accent)" fill-opacity="0.75"/>
-            <circle cx="146" cy="64" r="4" fill="currentColor" fill-opacity="0.45"/>
-            <circle cx="164" cy="160" r="4" fill="currentColor" fill-opacity="0.45"/>
-            <line x1="146" y1="64" x2="272" y2="110" stroke="currentColor" stroke-opacity="0.2"/>
-            <line x1="272" y1="110" x2="164" y2="160" stroke="currentColor" stroke-opacity="0.2"/>
-          </svg>
-          <div class="cover-plate-label"><span>Folio 04</span><span>Academic Frontend</span></div>
-          <div class="cover-plate-title">Radial Club Map</div>
+        <div class="case-banner-demo">
+          <div class="live-preview">
+            <div class="live-preview-head mono">
+              <span>Site Architecture</span>
+              <span style="color:var(--mute)">Interactive</span>
+            </div>
+            <div class="live-preview-tabs">
+              <button class="lp-tab active" type="button" data-tab-target="cn-1">Club Directory</button>
+              <button class="lp-tab" type="button" data-tab-target="cn-2">Activities</button>
+              <button class="lp-tab" type="button" data-tab-target="cn-3">Frontend Craft</button>
+            </div>
+            <div class="lp-body" data-tab-pane="cn-1">
+              <div><strong>Explore Clubs in Nepal</strong><p style="margin-top:6px">Multi-page layout helping students discover communities and local clubs cleanly.</p></div>
+              <div class="lp-items"><span>Multi-page HTML</span><span>Club listings</span><span>Navigation</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="cn-2" style="display:none">
+              <div><strong>Creative Experiences</strong><p style="margin-top:6px">Dedicated activity sections organized with mobile-first responsive grids.</p></div>
+              <div class="lp-items"><span>Activity grids</span><span>Responsive CSS</span><span>Readable UI</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="cn-3" style="display:none">
+              <div><strong>Vanilla JavaScript Interactions</strong><p style="margin-top:6px">Interactive UI components written with zero external framework dependencies.</p></div>
+              <div class="lp-items"><span>Vanilla JS</span><span>Zero dependencies</span><span>Fast load</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -182,5 +194,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/pages.js"></script>
 </body>
 </html>

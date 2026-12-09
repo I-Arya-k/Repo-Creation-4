@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Khanal Portfolio — Home Page (Editorial Monograph + Interactive Stage)
+   Arya Khanal Portfolio — Home Page (Sticky Chapter Rail + Asymmetric Layout)
    ========================================================================== */
 
 /* Loader Curtain */
@@ -7,8 +7,8 @@
   position: fixed;
   inset: 0;
   z-index: 250;
-  background: #171a1e;
-  color: #ebe8df;
+  background: #0e181b;
+  color: #e5eae7;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -25,8 +25,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: #999ea6;
-  border-bottom: 1px solid rgba(235, 232, 223, 0.14);
+  color: #8fa2a6;
+  border-bottom: 1px solid rgba(229, 234, 231, 0.14);
   padding-bottom: 14px;
 }
 
@@ -38,14 +38,14 @@
 .ld-bar {
   width: 100%;
   height: 1px;
-  background: rgba(235, 232, 223, 0.18);
+  background: rgba(229, 234, 231, 0.16);
   overflow: hidden;
 }
 
 .ld-fill {
   width: 0%;
   height: 100%;
-  background: #d97757;
+  background: #68b0ab;
   transition: width 0.08s linear;
 }
 
@@ -54,42 +54,68 @@
   line-height: 0.88;
   letter-spacing: -0.04em;
   align-self: flex-end;
-  color: #ebe8df;
 }
 
-/* Architectural Hero Split */
+/* Floating Side Chapter Rail (Desktop) */
+.chapter-rail {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 8px;
+  border: 1px solid var(--line);
+  background: var(--nav-bg);
+  backdrop-filter: blur(8px);
+}
+
+.chapter-rail a {
+  text-decoration: none;
+  font: 500 10px "IBM Plex Mono", monospace;
+  color: var(--mute);
+  padding: 3px 5px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.chapter-rail a:hover,
+.chapter-rail a.active {
+  color: var(--accent-fg);
+  background: var(--accent);
+}
+
+/* Asymmetric Hero Composition */
 .hero {
-  padding: 68px 0 64px;
+  padding: 58px 0 64px;
   border-bottom: 1px solid var(--line);
+}
+
+.hero-top-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 20px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid var(--line);
+  color: var(--mute);
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.85fr;
+  grid-template-columns: 1.28fr 0.82fr;
   gap: 52px;
   align-items: center;
 }
 
-.hero-kicker {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 18px;
-  color: var(--mute);
-}
-
-.hero-kicker i {
-  display: inline-block;
-  width: 28px;
-  height: 1px;
-  background: var(--accent);
-}
-
 .hero h1 {
-  font-size: clamp(42px, 5.8vw, 68px);
-  line-height: 1.04;
+  font-size: clamp(44px, 6.2vw, 76px);
+  line-height: 1.02;
   font-weight: 400;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .hero h1 em {
@@ -102,9 +128,7 @@
   display: inline-flex;
   flex-wrap: wrap;
   border: 1px solid var(--line-strong);
-  border-radius: 3px;
   margin-bottom: 18px;
-  overflow: hidden;
 }
 
 .lens-btn {
@@ -114,7 +138,7 @@
   color: var(--mute);
   padding: 7px 14px;
   cursor: pointer;
-  font: 500 11.5px "IBM Plex Mono", monospace;
+  font: 500 11px "IBM Plex Mono", monospace;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -173,24 +197,24 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 0 24px 48px rgba(20, 22, 26, 0.2);
+  box-shadow: 0 24px 48px rgba(14, 24, 27, 0.24);
 }
 
 /* Brushed Metallic Silver Front */
 .fc.f {
   background:
-    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.78), transparent 52%),
-    linear-gradient(135deg, #eceff2 0%, #cfd5dc 36%, #b4bcc6 70%, #dfe3e8 100%);
-  color: #181b20;
-  border: 1px solid rgba(255, 255, 255, 0.8);
+    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.8), transparent 52%),
+    linear-gradient(135deg, #eef1f4 0%, #cfd6dd 36%, #b3bcc6 70%, #dfe4e9 100%);
+  color: #14191d;
+  border: 1px solid rgba(255, 255, 255, 0.82);
 }
 
 /* Sleek Matte Black Back */
 .fc.b {
   background:
-    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(217, 119, 87, 0.14), transparent 55%),
-    linear-gradient(145deg, #17191c 0%, #0b0c0e 100%);
-  color: #ece9e0;
+    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(104, 176, 171, 0.16), transparent 55%),
+    linear-gradient(145deg, #141618 0%, #090a0b 100%);
+  color: #e8ece9;
   border: 1px solid rgba(255, 255, 255, 0.14);
   transform: rotateY(180deg);
   font-size: 14px;
@@ -205,7 +229,7 @@
 .fc .ak {
   font: italic 400 46px Newsreader, Georgia, serif;
   line-height: 0.85;
-  color: #1f2329;
+  color: #152226;
 }
 
 .fc .nm {
@@ -216,16 +240,16 @@
 .fc-engraving {
   width: 34px;
   height: 22px;
-  border: 1px solid rgba(24, 27, 32, 0.35);
+  border: 1px solid rgba(20, 25, 29, 0.35);
   border-radius: 3px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(148, 155, 165, 0.45));
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(148, 155, 165, 0.45));
 }
 
 .fc.b .card-back-rows {
   display: grid;
   gap: 5px;
   font-size: 13.5px;
-  color: #d4d0c7;
+  color: #cbd5d1;
 }
 
 .hint {
@@ -234,10 +258,10 @@
   text-align: center;
 }
 
-/* Editorial Pull-Quote Spread (About) */
+/* About Spread with "Currently" Strip */
 .about-spread {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  grid-template-columns: 0.9fr 1.1fr;
   gap: 44px;
   align-items: start;
 }
@@ -248,10 +272,31 @@
   line-height: 1.72;
 }
 
-/* Creative Split-Pane Interactive Project Stage */
+.currently-bar {
+  margin-top: 26px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  display: grid;
+  gap: 8px;
+  font-size: 13.5px;
+}
+
+.currently-bar div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.currently-bar span {
+  color: var(--inv-mute);
+}
+
+/* Interactive Split-Pane Project Showcase (Grounded in Real Project UI) */
 .stage-layout {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 0.95fr 1.05fr;
   gap: 36px;
   align-items: start;
 }
@@ -262,10 +307,10 @@
 
 .stage-item {
   display: grid;
-  grid-template-columns: 42px 1fr auto;
+  grid-template-columns: 38px 1fr auto;
   gap: 14px;
   align-items: baseline;
-  padding: 22px 14px;
+  padding: 24px 12px;
   border-bottom: 1px solid var(--line);
   text-decoration: none;
   cursor: pointer;
@@ -275,7 +320,7 @@
 .stage-item:hover,
 .stage-item.active {
   background: var(--surface);
-  padding-left: 20px;
+  padding-left: 18px;
 }
 
 .stage-item.active h3 {
@@ -302,11 +347,7 @@
   top: 84px;
   border: 1px solid var(--line-strong);
   background: var(--surface);
-  overflow: hidden;
-}
-
-.stage-panel-body {
-  padding: 24px;
+  padding: 26px;
 }
 
 .stage-panel-meta {
@@ -314,24 +355,25 @@
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  margin-bottom: 12px;
-  color: var(--mute);
+  margin-bottom: 10px;
+  color: var(--accent);
 }
 
 .stage-panel h3 {
-  font-size: 28px;
+  font-size: 30px;
   line-height: 1.15;
   margin-bottom: 10px;
 }
 
-.stage-panel p {
+.stage-panel > p {
   margin: 0 0 18px;
   color: var(--mute);
   font-size: 15px;
-  line-height: 1.68;
+  line-height: 1.66;
 }
 
 .stage-panel-foot {
+  margin-top: 18px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
   display: flex;
@@ -341,7 +383,31 @@
   flex-wrap: wrap;
 }
 
-/* Specimen Grid (Toolbox on Home) */
+/* Interactive Stack Highlighter (Toolbox) */
+.stack-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.stack-filter-btn {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--inv-mute);
+  padding: 6px 14px;
+  cursor: pointer;
+  font: 500 11px "IBM Plex Mono", monospace;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.stack-filter-btn.active {
+  background: #68b0ab;
+  border-color: #68b0ab;
+  color: #0e181b;
+}
+
 .specimen-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -350,14 +416,18 @@
 }
 
 .specimen-cell {
-  padding: 26px 24px;
+  padding: 24px;
   border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  transition: background-color 0.2s ease;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
 }
 
-.specimen-cell:hover {
-  background: rgba(255, 255, 255, 0.03);
+.specimen-cell.dimmed {
+  opacity: 0.28;
+}
+
+.specimen-cell.highlighted {
+  background: rgba(104, 176, 171, 0.08);
 }
 
 .specimen-head {
@@ -380,7 +450,7 @@
 
 .specimen-note {
   font-size: 11px;
-  color: #e28768;
+  color: #d4b079;
 }
 
 /* Journey Editorial Rows */
@@ -408,9 +478,15 @@
   line-height: 1.68;
 }
 
+@media (max-width: 1260px) {
+  .chapter-rail {
+    display: none;
+  }
+}
+
 @media (max-width: 900px) {
   .hero {
-    padding: 44px 0;
+    padding: 40px 0 48px;
   }
   .hero-grid,
   .about-spread,

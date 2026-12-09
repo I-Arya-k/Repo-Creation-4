@@ -6,21 +6,21 @@ Multi-page personal portfolio website for Arya Khanal, a Frontend Developer and 
 
 ```text
 Personal Portfolio/
-├── index.html                          # Landing page with loader, 3D silver/black card, focus lens, split-pane project stage
-├── projects.html                       # Filterable overview of all client and academic projects with custom SVG cover plates
+├── index.html                          # Landing page with loader, 3D silver/black card, chapter rail, interactive project stage
+├── projects.html                       # Magazine-style alternating project spreads with category filters and interactive tabs
 ├── about.html                          # Profile, principles, hairline ledger stats, and education/experience timeline
 ├── skills.html                         # Skills matrix with proficiency tiers and direct project links
 ├── contact.html                        # Direct contact channels, copy-email button, and interactive email composer
 ├── README.md                           # Project documentation
 ├── assets/
 │   ├── css/
-│   │   ├── base.css                    # Warm archival stone, charcoal, and terracotta palette; typography, masthead, ledger, covers
-│   │   ├── home.css                    # Preloader curtain, focus lens bar, 3D silver/black card, split-pane stage, specimen grid
-│   │   └── pages.css                   # Subpage heroes, project filters, case study banners, skill tier matrix, contact form
+│   │   ├── base.css                    # Warm alabaster, Prussian teal-slate, and seafoam palette; typography, masthead, live previews
+│   │   ├── home.css                    # Preloader curtain, chapter rail, focus lens, 3D silver/black card, stage, stack highlighter
+│   │   └── pages.css                   # Subpage heroes, alternating project spreads, case study banners, skill matrix, contact form
 │   └── js/
 │       ├── main.js                     # Theme switcher, Kathmandu NPT clock, and mobile menu drawer
-│       ├── home.js                     # Loader progress curtain, 3D card tilt and flip, focus lens switcher, split-pane stage
-│       └── pages.js                    # Project category filtering, copy-email helper, and mailto form composer
+│       ├── home.js                     # Loader curtain, 3D card tilt and flip, focus lens, chapter rail, live project stage
+│       └── pages.js                    # Project category filtering, interactive preview tabs, copy-email helper, mailto composer
 └── projects/
     ├── shangri-la-globe-travels.html   # Case study: Shangri-La Globe Travels (Client Website)
     ├── aabha-group.html                # Case study: Aabha Group Pvt. Ltd. (Client Website)
@@ -30,22 +30,23 @@ Personal Portfolio/
 
 ## Design Highlights
 
-- **Editorial Monograph Aesthetic**: Warm archival stone (`#edeae2`), inkwell charcoal (`#1f2226`), burnished terracotta (`#a84b31`), and smoked graphite (`#1b1f23`) across light and dark modes.
-- **Reading-First Typography**: `Newsreader` for editorial headings, `Plus Jakarta Sans` (`16.5px / 1.7` line height) for body copy, and `IBM Plex Mono` for compact folio stamps.
-- **Bespoke Frontend Craft**:
-  - Loading curtain with hairline progress rule and numeral counter on `index.html`.
+- **Calm Editorial Palette**: Warm alabaster (`#f1efe9`), deep Prussian teal-slate (`#152226`), and muted teal (`#256d6b`) in light mode, paired with velvet midnight teal (`#0e181b`) and seafoam (`#68b0ab`) in dark mode.
+- **Reading-First Typography**: `Newsreader` for headings, `Plus Jakarta Sans` (`16.5px / 1.7` line height) for body copy, and `IBM Plex Mono` for compact technical labels.
+- **Interactive Frontend Craft**:
+  - Loading curtain with hairline progress rule and serif numeral counter on `index.html`.
   - 3D pointer-tilting and click-to-flip business card with a brushed silver front and matte black back.
+  - Sticky right-side chapter rail (`00` to `05`) tracking scroll position on desktop.
   - Tactile Hero Focus Lens switcher (`Frontend`, `Client Builds`, `Full-Stack Study`).
-  - Interactive Split-Pane Project Stage on `index.html` with live-updating custom SVG geometric cover plates (`Contour & Itinerary`, `Four Divisions Grid`, `Modular Curriculum`, `Radial Club Map`).
-  - Hairline ledger stats and bordered specimen grid instead of generic cards or progress bars.
+  - Interactive Project Feature Previews grounded in the actual sections of each project (packages, divisions, LMS modules, club discovery) across `index.html`, `projects.html`, and `projects/*.html`.
+  - Interactive Stack Highlighter on `index.html` and proficiency tier matrix on `skills.html`.
 
 ## Pages Overview
 
-- **Home (`index.html`)**: Combines the loader, 3D silver/black card, Focus Lens hero, folio note ledger, Split-Pane Project Stage, specimen toolbox grid, journey table, and contact band.
-- **Projects (`projects.html`)**: Filterable index (`All`, `Client Work`, `Academic`, `In Progress`) featuring custom SVG cover plates linking to each case study in `projects/`.
-- **Individual Project Pages (`projects/*.html`)**: Dedicated case study pages detailing project scope, role, deliverables, tech stack, learnings, and project switcher navigation.
+- **Home (`index.html`)**: Combines the loader, 3D silver/black card, Focus Lens hero, About ledger, interactive Split-Pane Project Stage, filterable toolbox grid, journey table, and contact band.
+- **Projects (`projects.html`)**: Alternating magazine spreads (`All`, `Client Work`, `Academic`, `In Progress`) with interactive feature previews linking to each case study in `projects/`.
+- **Individual Project Pages (`projects/*.html`)**: Dedicated case study pages detailing project scope, role, deliverables, interactive feature tabs, tech stack, learnings, and project switcher navigation.
 - **About (`about.html`)**: Covers personal background, principles, and education/client timeline.
-- **Skills (`skills.html`)**: Organizes technical skills by proficiency tier (`Core`, `Working`, `Basic`, `Learning`, `Academic`) and links directly to the projects where each skill is used.
+- **Skills (`skills.html`)**: Organizes technical skills by tier (`Core`, `Working`, `Basic`, `Learning`, `Academic`) and links directly to the projects where each skill is used.
 - **Contact (`contact.html`)**: Provides direct email, phone, GitHub, LinkedIn, live Kathmandu time (NPT), and a form that composes a pre-filled `mailto:` message.
 
 ## Running Locally

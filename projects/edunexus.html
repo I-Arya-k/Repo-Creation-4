@@ -84,18 +84,30 @@
           <h2>Exploring full-stack MVC architecture with courses, lessons, and quizzes.</h2>
           <p>Built as an academic learning project with AI assistance to understand server-rendered MVC routing, relational data models in SQLite, and role-based permissions.</p>
         </div>
-        <div class="cover-plate" aria-hidden="true">
-          <svg viewBox="0 0 400 220" fill="none">
-            <rect x="44" y="42" width="88" height="48" stroke="currentColor" stroke-opacity="0.22"/>
-            <rect x="156" y="42" width="88" height="48" stroke="var(--accent)" stroke-opacity="0.65"/>
-            <rect x="268" y="42" width="88" height="48" stroke="currentColor" stroke-opacity="0.22"/>
-            <rect x="100" y="126" width="88" height="48" stroke="currentColor" stroke-opacity="0.22"/>
-            <rect x="212" y="126" width="88" height="48" stroke="var(--accent)" stroke-opacity="0.65"/>
-            <line x1="200" y1="90" x2="144" y2="126" stroke="currentColor" stroke-opacity="0.24"/>
-            <line x1="200" y1="90" x2="256" y2="126" stroke="currentColor" stroke-opacity="0.24"/>
-          </svg>
-          <div class="cover-plate-label"><span>Folio 03</span><span>Academic LMS</span></div>
-          <div class="cover-plate-title">Modular Curriculum</div>
+        <div class="case-banner-demo">
+          <div class="live-preview">
+            <div class="live-preview-head mono">
+              <span>LMS Modules</span>
+              <span style="color:var(--mute)">Interactive</span>
+            </div>
+            <div class="live-preview-tabs">
+              <button class="lp-tab active" type="button" data-tab-target="en-1">Courses</button>
+              <button class="lp-tab" type="button" data-tab-target="en-2">Lessons &amp; Quizzes</button>
+              <button class="lp-tab" type="button" data-tab-target="en-3">Role Access</button>
+            </div>
+            <div class="lp-body" data-tab-pane="en-1">
+              <div><strong>Course Browsing &amp; Enrollment</strong><p style="margin-top:6px">Learners browse courses and enroll through server-rendered MVC views.</p></div>
+              <div class="lp-items"><span>Course catalog</span><span>Enrollment</span><span>MVC views</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="en-2" style="display:none">
+              <div><strong>Structured Lessons &amp; Quizzes</strong><p style="margin-top:6px">Step-by-step lesson pages paired with quiz assessments saved in SQLite.</p></div>
+              <div class="lp-items"><span>Lesson modules</span><span>Quiz engine</span><span>SQLite DB</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="en-3" style="display:none">
+              <div><strong>Role-Based Access Control</strong><p style="margin-top:6px">Separates student learning actions from administrative management routes.</p></div>
+              <div class="lp-items"><span>ASP.NET Core MVC</span><span>C# controllers</span><span>Role auth</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -182,5 +194,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/pages.js"></script>
 </body>
 </html>

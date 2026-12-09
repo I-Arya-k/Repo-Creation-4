@@ -84,15 +84,35 @@
           <h2>Presenting tour packages clearly across desktop and mobile.</h2>
           <p>Designed to help travelers browse tour packages, compare travel services, and explore destination galleries without clutter—backed by an AI-assisted PHP panel for updating listings and uploading media.</p>
         </div>
-        <div class="cover-plate" aria-hidden="true">
-          <svg viewBox="0 0 400 220" fill="none">
-            <path d="M-20 180 Q 80 80, 190 130 T 420 65" stroke="currentColor" stroke-opacity="0.24" stroke-width="1.2"/>
-            <path d="M-20 198 Q 100 115, 210 152 T 420 100" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-            <path d="M-20 150 Q 70 50, 175 104 T 420 42" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="1.4"/>
-            <circle cx="295" cy="68" r="22" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="1.2"/>
-          </svg>
-          <div class="cover-plate-label"><span>Folio 01</span><span>2025 · Client</span></div>
-          <div class="cover-plate-title">Contour &amp; Itinerary</div>
+        <div class="case-banner-demo">
+          <div class="live-preview">
+            <div class="live-preview-head mono">
+              <span>Site Sections</span>
+              <span style="color:var(--mute)">Interactive</span>
+            </div>
+            <div class="live-preview-tabs">
+              <button class="lp-tab active" type="button" data-tab-target="sg-1">Tour Packages</button>
+              <button class="lp-tab" type="button" data-tab-target="sg-2">Services</button>
+              <button class="lp-tab" type="button" data-tab-target="sg-3">Galleries</button>
+              <button class="lp-tab" type="button" data-tab-target="sg-4">PHP Panel</button>
+            </div>
+            <div class="lp-body" data-tab-pane="sg-1">
+              <div><strong>Multi-page Package Listings</strong><p style="margin-top:6px">Structured tour cards and detail pages designed for clear reading on mobile and desktop.</p></div>
+              <div class="lp-items"><span>Tour cards</span><span>Responsive layout</span><span>Multi-page HTML</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="sg-2" style="display:none">
+              <div><strong>Travel Services Overview</strong><p style="margin-top:6px">Dedicated service pages organizing booking support and agency offerings cleanly.</p></div>
+              <div class="lp-items"><span>Service sections</span><span>Navigation</span><span>CSS3 grid</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="sg-3" style="display:none">
+              <div><strong>Destination Image Galleries</strong><p style="margin-top:6px">Interactive JavaScript gallery views highlighting travel photography.</p></div>
+              <div class="lp-items"><span>Interactive JS</span><span>Gallery grid</span><span>Responsive media</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="sg-4" style="display:none">
+              <div><strong>Content &amp; Upload Panel</strong><p style="margin-top:6px">AI-assisted PHP workflow for managing package listings and image uploads.</p></div>
+              <div class="lp-items"><span>PHP (AI-assisted)</span><span>Uploads</span><span>Content panel</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -179,5 +199,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/pages.js"></script>
 </body>
 </html>

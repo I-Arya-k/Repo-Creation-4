@@ -67,23 +67,13 @@
         <span class="mono" id="proj-count" style="color:var(--mute)">Showing 4 of 4 projects</span>
       </div>
 
-      <div class="proj-grid">
-        <a class="proj-card" href="projects/shangri-la-globe-travels.html" data-category="client in-progress">
-          <div class="cover-plate" aria-hidden="true">
-            <svg viewBox="0 0 400 180" fill="none">
-              <path d="M-20 150 Q 80 65, 190 110 T 420 55" stroke="currentColor" stroke-opacity="0.24" stroke-width="1.2"/>
-              <path d="M-20 165 Q 100 95, 210 128 T 420 85" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-              <path d="M-20 125 Q 70 40, 175 88 T 420 35" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1.3"/>
-              <circle cx="290" cy="58" r="18" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1.2"/>
-            </svg>
-            <div class="cover-plate-label"><span>Folio 01</span><span>2025 · Client</span></div>
-            <div class="cover-plate-title">Contour &amp; Itinerary</div>
-          </div>
-          <div class="proj-card-body">
+      <div class="proj-spread-list">
+        <article class="proj-spread" data-category="client in-progress">
+          <div class="proj-spread-info">
             <div>
               <div class="proj-card-top">
-                <span class="mono" style="color:var(--mute)">01 · Travel Agency</span>
-                <span class="proj-badge">In Progress</span>
+                <span class="mono" style="color:var(--mute)">01 · 2025 · Travel Agency</span>
+                <span class="proj-badge">Client · In Progress</span>
               </div>
               <h2>Shangri-La Globe Travels</h2>
               <p>Multi-page travel agency website featuring tour packages, travel services, and destination galleries. Responsive frontend and layouts built by me, paired with AI-assisted content panel and upload features.</p>
@@ -92,30 +82,50 @@
               <div class="tag-row">
                 <span class="tag">HTML</span>
                 <span class="tag">CSS</span>
-                <span class="tag">JS</span>
+                <span class="tag">JavaScript</span>
                 <span class="tag">PHP (AI-assisted)</span>
               </div>
-              <span class="mono" style="color:var(--accent)">Case study →</span>
+              <a class="btn sm p" href="projects/shangri-la-globe-travels.html">Read case study →</a>
             </div>
           </div>
-        </a>
-
-        <a class="proj-card" href="projects/aabha-group.html" data-category="client in-progress">
-          <div class="cover-plate" aria-hidden="true">
-            <svg viewBox="0 0 400 180" fill="none">
-              <line x1="200" y1="0" x2="200" y2="180" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-              <line x1="0" y1="90" x2="400" y2="90" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-              <rect x="130" y="34" width="140" height="112" stroke="var(--accent)" stroke-opacity="0.5" stroke-width="1.2"/>
-              <circle cx="200" cy="90" r="24" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.2"/>
-            </svg>
-            <div class="cover-plate-label"><span>Folio 02</span><span>2025 · Client</span></div>
-            <div class="cover-plate-title">Four Divisions Grid</div>
+          <div class="proj-spread-demo">
+            <div class="live-preview">
+              <div class="live-preview-head mono">
+                <span>Site Sections</span>
+                <span style="color:var(--mute)">Interactive</span>
+              </div>
+              <div class="live-preview-tabs">
+                <button class="lp-tab active" type="button" data-tab-target="sg-1">Tour Packages</button>
+                <button class="lp-tab" type="button" data-tab-target="sg-2">Services</button>
+                <button class="lp-tab" type="button" data-tab-target="sg-3">Galleries</button>
+                <button class="lp-tab" type="button" data-tab-target="sg-4">PHP Panel</button>
+              </div>
+              <div class="lp-body" data-tab-pane="sg-1">
+                <div><strong>Multi-page Package Listings</strong><p style="margin-top:6px">Structured tour cards and detail pages designed for clear reading on mobile and desktop.</p></div>
+                <div class="lp-items"><span>Tour cards</span><span>Responsive layout</span><span>Multi-page HTML</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="sg-2" style="display:none">
+                <div><strong>Travel Services Overview</strong><p style="margin-top:6px">Dedicated service pages organizing booking support and agency offerings cleanly.</p></div>
+                <div class="lp-items"><span>Service sections</span><span>Navigation</span><span>CSS3 grid</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="sg-3" style="display:none">
+                <div><strong>Destination Image Galleries</strong><p style="margin-top:6px">Interactive JavaScript gallery views highlighting travel photography.</p></div>
+                <div class="lp-items"><span>Interactive JS</span><span>Gallery grid</span><span>Responsive media</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="sg-4" style="display:none">
+                <div><strong>Content &amp; Upload Panel</strong><p style="margin-top:6px">AI-assisted PHP workflow for managing package listings and image uploads.</p></div>
+                <div class="lp-items"><span>PHP (AI-assisted)</span><span>Uploads</span><span>Content panel</span></div>
+              </div>
+            </div>
           </div>
-          <div class="proj-card-body">
+        </article>
+
+        <article class="proj-spread reverse" data-category="client in-progress">
+          <div class="proj-spread-info">
             <div>
               <div class="proj-card-top">
-                <span class="mono" style="color:var(--mute)">02 · Corporate</span>
-                <span class="proj-badge">In Progress</span>
+                <span class="mono" style="color:var(--mute)">02 · 2025 · Corporate</span>
+                <span class="proj-badge">Client · In Progress</span>
               </div>
               <h2>Aabha Group Pvt. Ltd.</h2>
               <p>Multi-division corporate website covering media, advertising, IT hardware, and consultancy services. Built with responsive section architectures, interactive UI components, and AI-assisted admin uploads.</p>
@@ -124,33 +134,50 @@
               <div class="tag-row">
                 <span class="tag">HTML</span>
                 <span class="tag">CSS</span>
-                <span class="tag">JS</span>
+                <span class="tag">JavaScript</span>
                 <span class="tag">PHP (AI-assisted)</span>
               </div>
-              <span class="mono" style="color:var(--accent)">Case study →</span>
+              <a class="btn sm p" href="projects/aabha-group.html">Read case study →</a>
             </div>
           </div>
-        </a>
-
-        <a class="proj-card" href="projects/edunexus.html" data-category="academic">
-          <div class="cover-plate" aria-hidden="true">
-            <svg viewBox="0 0 400 180" fill="none">
-              <rect x="44" y="32" width="88" height="44" stroke="currentColor" stroke-opacity="0.22"/>
-              <rect x="156" y="32" width="88" height="44" stroke="var(--accent)" stroke-opacity="0.6"/>
-              <rect x="268" y="32" width="88" height="44" stroke="currentColor" stroke-opacity="0.22"/>
-              <rect x="100" y="102" width="88" height="44" stroke="currentColor" stroke-opacity="0.22"/>
-              <rect x="212" y="102" width="88" height="44" stroke="var(--accent)" stroke-opacity="0.6"/>
-              <line x1="200" y1="76" x2="144" y2="102" stroke="currentColor" stroke-opacity="0.24"/>
-              <line x1="200" y1="76" x2="256" y2="102" stroke="currentColor" stroke-opacity="0.24"/>
-            </svg>
-            <div class="cover-plate-label"><span>Folio 03</span><span>Academic LMS</span></div>
-            <div class="cover-plate-title">Modular Curriculum</div>
+          <div class="proj-spread-demo">
+            <div class="live-preview">
+              <div class="live-preview-head mono">
+                <span>Company Divisions</span>
+                <span style="color:var(--mute)">Interactive</span>
+              </div>
+              <div class="live-preview-tabs">
+                <button class="lp-tab active" type="button" data-tab-target="ag-1">Media &amp; Ads</button>
+                <button class="lp-tab" type="button" data-tab-target="ag-2">IT Hardware</button>
+                <button class="lp-tab" type="button" data-tab-target="ag-3">Consultancy</button>
+                <button class="lp-tab" type="button" data-tab-target="ag-4">Admin Uploads</button>
+              </div>
+              <div class="lp-body" data-tab-pane="ag-1">
+                <div><strong>Media &amp; Advertising</strong><p style="margin-top:6px">Dedicated division pages unifying media campaigns and advertising work under one corporate system.</p></div>
+                <div class="lp-items"><span>Division pages</span><span>Responsive UI</span><span>Brand layout</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="ag-2" style="display:none">
+                <div><strong>IT Hardware Division</strong><p style="margin-top:6px">Structured overview for hardware solutions integrated cleanly into the corporate navigation.</p></div>
+                <div class="lp-items"><span>Interactive components</span><span>JS UI</span><span>Hardware showcase</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="ag-3" style="display:none">
+                <div><strong>Consultancy Services</strong><p style="margin-top:6px">Clear presentation of advisory offerings designed for quick client scanning.</p></div>
+                <div class="lp-items"><span>Consultancy page</span><span>Mobile-first</span><span>HTML5 &amp; CSS3</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="ag-4" style="display:none">
+                <div><strong>AI-Assisted Admin &amp; Uploads</strong><p style="margin-top:6px">PHP content management panel and file upload support built with AI assistance.</p></div>
+                <div class="lp-items"><span>PHP (AI-assisted)</span><span>Admin panel</span><span>Media uploads</span></div>
+              </div>
+            </div>
           </div>
-          <div class="proj-card-body">
+        </article>
+
+        <article class="proj-spread" data-category="academic">
+          <div class="proj-spread-info">
             <div>
               <div class="proj-card-top">
-                <span class="mono" style="color:var(--mute)">03 · Learning Portal</span>
-                <span class="proj-badge">Academic</span>
+                <span class="mono" style="color:var(--mute)">03 · Academic · LMS</span>
+                <span class="proj-badge">Academic Build</span>
               </div>
               <h2>EduNexus</h2>
               <p>Academic learning management system supporting course discovery, student enrollment, structured lessons, quizzes, and role-based access control. Developed with AI assistance as a full-stack learning project.</p>
@@ -161,30 +188,42 @@
                 <span class="tag">C#</span>
                 <span class="tag">SQLite</span>
               </div>
-              <span class="mono" style="color:var(--accent)">Case study →</span>
+              <a class="btn sm p" href="projects/edunexus.html">Read case study →</a>
             </div>
           </div>
-        </a>
-
-        <a class="proj-card" href="projects/creative-nexus-club.html" data-category="academic">
-          <div class="cover-plate" aria-hidden="true">
-            <svg viewBox="0 0 400 180" fill="none">
-              <circle cx="200" cy="90" r="64" stroke="currentColor" stroke-opacity="0.18"/>
-              <circle cx="200" cy="90" r="38" stroke="var(--accent)" stroke-opacity="0.55"/>
-              <circle cx="264" cy="90" r="5" fill="var(--accent)" fill-opacity="0.7"/>
-              <circle cx="152" cy="54" r="4" fill="currentColor" fill-opacity="0.45"/>
-              <circle cx="168" cy="134" r="4" fill="currentColor" fill-opacity="0.45"/>
-              <line x1="152" y1="54" x2="264" y2="90" stroke="currentColor" stroke-opacity="0.2"/>
-              <line x1="264" y1="90" x2="168" y2="134" stroke="currentColor" stroke-opacity="0.2"/>
-            </svg>
-            <div class="cover-plate-label"><span>Folio 04</span><span>Academic Frontend</span></div>
-            <div class="cover-plate-title">Radial Club Map</div>
+          <div class="proj-spread-demo">
+            <div class="live-preview">
+              <div class="live-preview-head mono">
+                <span>LMS Modules</span>
+                <span style="color:var(--mute)">Interactive</span>
+              </div>
+              <div class="live-preview-tabs">
+                <button class="lp-tab active" type="button" data-tab-target="en-1">Courses</button>
+                <button class="lp-tab" type="button" data-tab-target="en-2">Lessons &amp; Quizzes</button>
+                <button class="lp-tab" type="button" data-tab-target="en-3">Role Access</button>
+              </div>
+              <div class="lp-body" data-tab-pane="en-1">
+                <div><strong>Course Browsing &amp; Enrollment</strong><p style="margin-top:6px">Learners browse courses and enroll through server-rendered MVC views.</p></div>
+                <div class="lp-items"><span>Course catalog</span><span>Enrollment</span><span>MVC views</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="en-2" style="display:none">
+                <div><strong>Structured Lessons &amp; Quizzes</strong><p style="margin-top:6px">Step-by-step lesson pages paired with quiz assessments saved in SQLite.</p></div>
+                <div class="lp-items"><span>Lesson modules</span><span>Quiz engine</span><span>SQLite DB</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="en-3" style="display:none">
+                <div><strong>Role-Based Access Control</strong><p style="margin-top:6px">Separates student learning actions from administrative management routes.</p></div>
+                <div class="lp-items"><span>ASP.NET Core MVC</span><span>C# controllers</span><span>Role auth</span></div>
+              </div>
+            </div>
           </div>
-          <div class="proj-card-body">
+        </article>
+
+        <article class="proj-spread reverse" data-category="academic">
+          <div class="proj-spread-info">
             <div>
               <div class="proj-card-top">
-                <span class="mono" style="color:var(--mute)">04 · Discovery</span>
-                <span class="proj-badge">Academic</span>
+                <span class="mono" style="color:var(--mute)">04 · Academic · Discovery</span>
+                <span class="proj-badge">Academic Build</span>
               </div>
               <h2>Creative Nexus Club</h2>
               <p>Multi-page discovery website for exploring student clubs, events, and creative activities across Nepal, featuring clean navigation, interactive components, and mobile-first responsive layouts.</p>
@@ -195,10 +234,35 @@
                 <span class="tag">CSS</span>
                 <span class="tag">JavaScript</span>
               </div>
-              <span class="mono" style="color:var(--accent)">Case study →</span>
+              <a class="btn sm p" href="projects/creative-nexus-club.html">Read case study →</a>
             </div>
           </div>
-        </a>
+          <div class="proj-spread-demo">
+            <div class="live-preview">
+              <div class="live-preview-head mono">
+                <span>Site Architecture</span>
+                <span style="color:var(--mute)">Interactive</span>
+              </div>
+              <div class="live-preview-tabs">
+                <button class="lp-tab active" type="button" data-tab-target="cn-1">Club Directory</button>
+                <button class="lp-tab" type="button" data-tab-target="cn-2">Activities</button>
+                <button class="lp-tab" type="button" data-tab-target="cn-3">Frontend Craft</button>
+              </div>
+              <div class="lp-body" data-tab-pane="cn-1">
+                <div><strong>Explore Clubs in Nepal</strong><p style="margin-top:6px">Multi-page layout helping students discover communities and local clubs cleanly.</p></div>
+                <div class="lp-items"><span>Multi-page HTML</span><span>Club listings</span><span>Navigation</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="cn-2" style="display:none">
+                <div><strong>Creative Experiences</strong><p style="margin-top:6px">Dedicated activity sections organized with mobile-first responsive grids.</p></div>
+                <div class="lp-items"><span>Activity grids</span><span>Responsive CSS</span><span>Readable UI</span></div>
+              </div>
+              <div class="lp-body" data-tab-pane="cn-3" style="display:none">
+                <div><strong>Vanilla JavaScript Interactions</strong><p style="margin-top:6px">Interactive UI components written with zero external framework dependencies.</p></div>
+                <div class="lp-items"><span>Vanilla JS</span><span>Zero dependencies</span><span>Fast load</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>

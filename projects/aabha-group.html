@@ -84,15 +84,35 @@
           <h2>One coherent brand system across four business divisions.</h2>
           <p>Organizing media, advertising, IT hardware, and consultancy services under a single clear navigation structure so corporate clients can inspect each division quickly.</p>
         </div>
-        <div class="cover-plate" aria-hidden="true">
-          <svg viewBox="0 0 400 220" fill="none">
-            <line x1="200" y1="0" x2="200" y2="220" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-            <line x1="0" y1="110" x2="400" y2="110" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
-            <rect x="120" y="42" width="160" height="136" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1.2"/>
-            <circle cx="200" cy="110" r="28" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.2"/>
-          </svg>
-          <div class="cover-plate-label"><span>Folio 02</span><span>2025 · Client</span></div>
-          <div class="cover-plate-title">Four Divisions Grid</div>
+        <div class="case-banner-demo">
+          <div class="live-preview">
+            <div class="live-preview-head mono">
+              <span>Company Divisions</span>
+              <span style="color:var(--mute)">Interactive</span>
+            </div>
+            <div class="live-preview-tabs">
+              <button class="lp-tab active" type="button" data-tab-target="ag-1">Media &amp; Ads</button>
+              <button class="lp-tab" type="button" data-tab-target="ag-2">IT Hardware</button>
+              <button class="lp-tab" type="button" data-tab-target="ag-3">Consultancy</button>
+              <button class="lp-tab" type="button" data-tab-target="ag-4">Admin Uploads</button>
+            </div>
+            <div class="lp-body" data-tab-pane="ag-1">
+              <div><strong>Media &amp; Advertising</strong><p style="margin-top:6px">Dedicated division pages unifying media campaigns and advertising work under one corporate system.</p></div>
+              <div class="lp-items"><span>Division pages</span><span>Responsive UI</span><span>Brand layout</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="ag-2" style="display:none">
+              <div><strong>IT Hardware Division</strong><p style="margin-top:6px">Structured overview for hardware solutions integrated cleanly into the corporate navigation.</p></div>
+              <div class="lp-items"><span>Interactive components</span><span>JS UI</span><span>Hardware showcase</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="ag-3" style="display:none">
+              <div><strong>Consultancy Services</strong><p style="margin-top:6px">Clear presentation of advisory offerings designed for quick client scanning.</p></div>
+              <div class="lp-items"><span>Consultancy page</span><span>Mobile-first</span><span>HTML5 &amp; CSS3</span></div>
+            </div>
+            <div class="lp-body" data-tab-pane="ag-4" style="display:none">
+              <div><strong>AI-Assisted Admin &amp; Uploads</strong><p style="margin-top:6px">PHP content management panel and file upload support built with AI assistance.</p></div>
+              <div class="lp-items"><span>PHP (AI-assisted)</span><span>Admin panel</span><span>Media uploads</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -179,5 +199,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/pages.js"></script>
 </body>
 </html>

@@ -6,8 +6,8 @@
   <title>Shangri-La Globe Travels — Arya Khanal</title>
   <meta name="description" content="Project case study: Shangri-La Globe Travels multi-page travel agency website by Arya Khanal.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/base.css?v=5">
+  <link rel="stylesheet" href="../assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="../about.html">About</a>
           <a href="../contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -84,12 +85,27 @@
           <h2>Presenting tour packages clearly across desktop and mobile.</h2>
           <p>Designed to help travelers browse tour packages, compare travel services, and explore destination galleries without clutter—backed by an AI-assisted PHP panel for updating listings and uploading media.</p>
         </div>
-        <ul class="case-highlights">
-          <li><span>Tour Packages</span><strong>Multi-page</strong></li>
-          <li><span>Services Overview</span><strong>Responsive</strong></li>
-          <li><span>Destination Galleries</span><strong>Interactive JS</strong></li>
-          <li><span>Content &amp; Upload Panel</span><strong>PHP · AI-assisted</strong></li>
-        </ul>
+        <div class="demo-deck" data-demo="shangrila">
+          <div class="deck-stage">
+            <div class="deck-stage-top mono"><span class="deck-tag">01 / Tour Packages</span><span>Interactive Deck</span></div>
+            <div>
+              <h4>Package Catalog &amp; Itineraries</h4>
+              <p>Multi-page tour layouts designed for clear browsing of routes, highlights, and pricing tiers across desktop and mobile.</p>
+            </div>
+          </div>
+          <div class="deck-controls">
+            <div class="deck-dots" aria-label="Slide selector">
+              <button class="active" type="button" aria-label="Slide 1"></button>
+              <button type="button" aria-label="Slide 2"></button>
+              <button type="button" aria-label="Slide 3"></button>
+              <button type="button" aria-label="Slide 4"></button>
+            </div>
+            <div class="deck-arrows">
+              <button class="mini-btn" type="button" data-deck-prev>← Prev</button>
+              <button class="mini-btn" type="button" data-deck-next>Next →</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -174,6 +190,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=5"></script>
 </body>
 </html>

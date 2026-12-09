@@ -6,8 +6,8 @@
   <title>EduNexus — Arya Khanal</title>
   <meta name="description" content="Project case study: EduNexus learning management system built with ASP.NET Core MVC, C#, and SQLite.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/base.css?v=5">
+  <link rel="stylesheet" href="../assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="../about.html">About</a>
           <a href="../contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -84,12 +85,21 @@
           <h2>Exploring full-stack MVC architecture with courses, lessons, and quizzes.</h2>
           <p>Built as an academic learning project with AI assistance to understand server-rendered MVC routing, relational data models in SQLite, and role-based permissions.</p>
         </div>
-        <ul class="case-highlights">
-          <li><span>Course Catalog &amp; Enrollment</span><strong>MVC Views</strong></li>
-          <li><span>Lessons &amp; Quizzes</span><strong>C# Controllers</strong></li>
-          <li><span>Role-Based Access</span><strong>Auth &amp; Roles</strong></li>
-          <li><span>Persistent Storage</span><strong>SQLite Database</strong></li>
-        </ul>
+        <div class="lms-stepper" data-demo="edunexus">
+          <div class="lms-steps">
+            <button class="lms-step-btn active" type="button">01 Browse</button>
+            <button class="lms-step-btn" type="button">02 Enroll</button>
+            <button class="lms-step-btn" type="button">03 Quizzes</button>
+            <button class="lms-step-btn" type="button">04 Roles</button>
+          </div>
+          <div class="lms-screen">
+            <span class="mono lms-tag" style="color:var(--accent)">Step 01 · MVC Catalog</span>
+            <div>
+              <h4>Browse Available Courses</h4>
+              <p>Learners explore structured course listings rendered through ASP.NET Core MVC views and clean card hierarchy.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -174,6 +184,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=5"></script>
 </body>
 </html>

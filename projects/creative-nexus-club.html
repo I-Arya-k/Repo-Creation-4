@@ -6,8 +6,8 @@
   <title>Creative Nexus Club — Arya Khanal</title>
   <meta name="description" content="Project case study: Creative Nexus Club multi-page discovery website for clubs and creative experiences in Nepal.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/base.css?v=5">
+  <link rel="stylesheet" href="../assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="../about.html">About</a>
           <a href="../contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -84,12 +85,20 @@
           <h2>Connecting people with clubs and creative activities in Nepal.</h2>
           <p>A pure frontend multi-page build focused on clean visual hierarchy, intuitive browsing across activity categories, and smooth responsive behavior on every screen size.</p>
         </div>
-        <ul class="case-highlights">
-          <li><span>Club Directory</span><strong>Multi-page HTML</strong></li>
-          <li><span>Creative Activities</span><strong>Categories</strong></li>
-          <li><span>Interactive Components</span><strong>Vanilla JS</strong></li>
-          <li><span>Mobile-First Grid</span><strong>Responsive CSS3</strong></li>
-        </ul>
+        <div class="club-demo" data-demo="creativenexus">
+          <div class="club-filters">
+            <button class="mini-btn active" type="button" data-club-cat="all">All Activities</button>
+            <button class="mini-btn" type="button" data-club-cat="arts">Arts &amp; Design</button>
+            <button class="mini-btn" type="button" data-club-cat="tech">Tech &amp; Code</button>
+            <button class="mini-btn" type="button" data-club-cat="outdoor">Culture &amp; Events</button>
+          </div>
+          <div class="club-list">
+            <div class="club-pill-card" data-cat="arts"><strong>Visual Arts Studio</strong><span>Design &amp; sketching</span></div>
+            <div class="club-pill-card" data-cat="tech"><strong>Web Builders Guild</strong><span>Frontend &amp; code</span></div>
+            <div class="club-pill-card" data-cat="outdoor"><strong>Kathmandu Heritage Walk</strong><span>Culture &amp; events</span></div>
+            <div class="club-pill-card" data-cat="arts"><strong>Photography Circle</strong><span>Visual storytelling</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -174,6 +183,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=5"></script>
 </body>
 </html>

@@ -6,8 +6,8 @@
   <title>Contact — Arya Khanal</title>
   <meta name="description" content="Contact Arya Khanal for frontend development projects, internships, or collaboration.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/base.css?v=5">
+  <link rel="stylesheet" href="assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="about.html">About</a>
           <a class="active" href="contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -132,6 +133,12 @@
           <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
       </div>
+
+      <div class="letter-preview" aria-live="polite">
+        <span class="mono" style="color:var(--accent);display:block;margin-bottom:6px">Live Message Preview</span>
+        <h3 id="lp-subject">[Portfolio] Client Website — Your Name</h3>
+        <p id="lp-body">Start typing your message to preview how your note will look...</p>
+      </div>
     </div>
   </section>
 
@@ -149,7 +156,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/main.js?v=5"></script>
+  <script src="assets/js/pages.js?v=5"></script>
 </body>
 </html>

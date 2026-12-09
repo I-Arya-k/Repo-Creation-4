@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Khanal Portfolio — Home Page (Toned-Down Original Editorial Flow)
+   Arya Khanal Portfolio — Home Page (Split Studio Hero + Sticky Stacking Cards)
    ========================================================================== */
 
 /* Loader Curtain */
@@ -33,17 +33,54 @@
   color: #f3ede4;
 }
 
-/* Hero */
+/* Split-Tinted Architectural Hero */
 #home {
-  padding: 76px 0 72px;
+  padding: 40px 0 56px;
+}
+
+.hero-shell {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  background: var(--surface-elev);
+}
+
+.hero-left {
+  padding: clamp(32px, 5vw, 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  background: radial-gradient(480px circle at var(--hx, 30%) var(--hy, 30%), var(--accent-soft), transparent 65%), var(--surface-elev);
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.hero-eyebrow i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 #home h1 {
-  font-size: clamp(46px, 7.6vw, 96px);
-  line-height: 0.94;
+  font-size: clamp(46px, 6.2vw, 84px);
+  line-height: 0.96;
   font-weight: 300;
   letter-spacing: -0.035em;
-  margin-bottom: 36px;
+  margin: 0 0 20px;
 }
 
 #home h1 .l {
@@ -51,37 +88,66 @@
 }
 
 #home h1 .l + .l {
-  padding-left: 4vw;
+  padding-left: 2.2vw;
   font-style: italic;
   color: var(--accent);
 }
 
-.hb {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 44px;
-  align-items: center;
+.lead {
+  max-width: 44ch;
+  color: var(--mute);
+  margin: 0 0 26px;
+  font-size: 17px;
+  line-height: 1.7;
 }
 
-.lead {
-  max-width: 48ch;
+.hero-meta-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
   color: var(--mute);
-  margin: 0 0 28px;
-  font-size: 17.5px;
-  line-height: 1.72;
+  font-size: 12px;
+}
+
+/* Right Studio Panel (Warm Espresso Frame for Silver/Black 3D Card) */
+.hero-right {
+  background:
+    radial-gradient(circle at 70% 25%, rgba(207, 169, 120, 0.16), transparent 60%),
+    #211e1b;
+  color: #f3ede4;
+  padding: clamp(32px, 5vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-right-head {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #a89f94;
 }
 
 /* 3D Interactive Silver Front / Sleek Black Back Card */
 .scene {
   perspective: 1100px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .cd {
   --rx: 0deg;
   --ry: 0deg;
   --f: 0deg;
-  width: min(390px, 86vw);
-  aspect-ratio: 1.62;
+  width: min(370px, 100%);
+  aspect-ratio: 1.6;
   position: relative;
   transform-style: preserve-3d;
   transform: rotateX(var(--rx)) rotateY(calc(var(--ry) + var(--f)));
@@ -99,29 +165,29 @@
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   border-radius: 16px;
-  padding: 24px;
+  padding: 22px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 0 22px 46px rgba(38, 35, 32, 0.16);
+  box-shadow: 0 26px 52px rgba(0, 0, 0, 0.42);
 }
 
 /* Brushed Silver Front */
 .fc.f {
   background:
-    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.78), transparent 52%),
-    linear-gradient(135deg, #eceef1 0%, #d2d7de 38%, #b9c0ca 72%, #e1e4e9 100%);
+    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.82), transparent 52%),
+    linear-gradient(135deg, #eef0f3 0%, #d2d7de 38%, #b9c0ca 72%, #e2e5ea 100%);
   color: #1f1e1c;
-  border: 1px solid rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.88);
 }
 
 /* Sleek Black Back */
 .fc.b {
   background:
-    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(207, 169, 120, 0.14), transparent 55%),
-    linear-gradient(145deg, #171615 0%, #0b0a09 100%);
+    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(207, 169, 120, 0.16), transparent 55%),
+    linear-gradient(145deg, #171615 0%, #090808 100%);
   color: #f3ede4;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   transform: rotateY(180deg);
   font-size: 14px;
 }
@@ -133,13 +199,13 @@
 }
 
 .fc .ak {
-  font: italic 300 46px Fraunces, Georgia, serif;
+  font: italic 300 44px Fraunces, Georgia, serif;
   line-height: 0.85;
   color: #262320;
 }
 
 .fc .nm {
-  font: 400 28px Fraunces, Georgia, serif;
+  font: 400 26px Fraunces, Georgia, serif;
   line-height: 1.1;
 }
 
@@ -150,93 +216,243 @@
   color: #dcd5cb;
 }
 
+.card-copy-trigger {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #cfa978;
+  font: 500 14px "Plus Jakarta Sans", Inter, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .hint {
   margin-top: 14px;
-  color: var(--mute);
+  color: #a89f94;
   text-align: center;
 }
 
-/* Selected Work Clean Horizontal Rows (Always Readable) */
-.list {
+/* Calm Pause-on-Hover Editorial Ribbon */
+.ribbon {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 15px 0;
   border-top: 1px solid var(--line);
-}
-
-.list:hover .proj:not(:hover) {
-  opacity: 0.62;
-}
-
-.proj {
-  display: grid;
-  grid-template-columns: 56px 1fr auto;
-  gap: 10px 20px;
-  align-items: baseline;
-  padding: 28px 0;
   border-bottom: 1px solid var(--line);
-  transition: opacity 0.25s ease;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.proj h3 {
-  font-size: clamp(24px, 3.4vw, 40px);
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  transition: transform 0.25s ease, color 0.25s ease;
-}
-
-.proj:hover h3 {
-  color: #cfa978;
-  transform: translateX(8px);
-}
-
-.proj p {
-  grid-column: 2;
-  margin: 4px 0 0;
+  background: var(--surface);
   color: var(--mute);
-  font-size: 15.5px;
-  line-height: 1.65;
-  max-width: 60ch;
+  font: italic 400 clamp(18px, 2.2vw, 24px) Fraunces, Georgia, serif;
 }
 
-.proj-stack {
-  grid-column: 2;
-  margin-top: 6px;
-  color: #cfa978;
-  font-size: 11px;
+.ribbon-track {
+  display: inline-block;
+  animation: ribbon-move 36s linear infinite;
 }
 
-.proj-meta {
+.ribbon:hover .ribbon-track {
+  animation-play-state: paused;
+}
+
+@keyframes ribbon-move {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Sticky Layered Stacking Project Folio Cards */
+.stack-deck {
+  display: grid;
+  gap: 28px;
+  padding-bottom: 12px;
+}
+
+.stack-card {
+  position: sticky;
+  top: 84px;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 28px;
+  padding: clamp(24px, 3.2vw, 36px);
+  border-radius: calc(var(--radius-ui) + 6px);
+  border: 1px solid rgba(243, 237, 228, 0.16);
+  background: #2b2724;
+  color: #f3ede4;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  align-items: center;
+  transition: border-color 0.25s ease, border-radius 0.25s ease;
+}
+
+.stack-card:nth-child(2) {
+  top: 98px;
+  background: #272320;
+}
+
+.stack-card:nth-child(3) {
+  top: 112px;
+  background: #24201d;
+}
+
+.stack-card:nth-child(4) {
+  top: 126px;
+  background: #201d1a;
+}
+
+.stack-card:hover {
+  border-color: #cfa978;
+}
+
+.stack-card-meta {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #cfa978;
+  margin-bottom: 12px;
+}
+
+.stack-card h3 {
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+.stack-card-desc {
+  color: #bdb4a8;
+  font-size: 15px;
+  line-height: 1.66;
+  margin: 0 0 18px;
+}
+
+.stack-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(243, 237, 228, 0.12);
+}
+
+.stack-card-demo {
+  padding: 18px;
+  border-radius: var(--radius-ui);
+  border: 1px solid rgba(243, 237, 228, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  --surface-elev: rgba(255, 255, 255, 0.06);
+  --line: rgba(243, 237, 228, 0.14);
+  --fg: #f3ede4;
+  --mute: #b5aca0;
+  --accent: #cfa978;
+  --accent-soft: rgba(207, 169, 120, 0.18);
+  --accent-fg: #1b1917;
+}
+
+/* Creative Asymmetric Bento Toolbox (With Live Accent + Radius Studio) */
+.toolbox-bento {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 22px;
+}
+
+.bento-card {
+  padding: 28px;
+  border-radius: var(--radius-ui);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  transition: border-radius 0.25s ease, border-color 0.2s ease;
+}
+
+.bento-card:hover {
+  border-color: var(--accent);
+}
+
+.bento-card h3 {
+  font: italic 400 24px Fraunces, Georgia, serif;
+  margin-bottom: 10px;
+}
+
+.bento-card p {
+  margin: 0 0 14px;
+  color: var(--mute);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.studio-controls {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: calc(var(--radius-ui) - 4px);
+  border: 1px solid var(--line);
+  background: var(--surface-elev);
+  display: grid;
+  gap: 12px;
+}
+
+.studio-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: center;
   gap: 10px;
-  color: var(--mute);
 }
 
-/* Toolbox Open 3-Column Layout */
-.skl {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 42px 36px;
+.playground-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
-.skl h3 {
-  font: italic 400 26px Fraunces, Georgia, serif;
-  margin-bottom: 12px;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 10px;
+.bento-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
 }
 
-.skl p {
-  margin: 0;
-  color: var(--mute);
-  font-size: 15.5px;
-  line-height: 1.8;
+.flow-node {
+  padding: 7px 12px;
+  border-radius: var(--radius-ui);
+  border: 1px solid var(--line);
+  background: var(--surface-elev);
+  font-size: 13px;
 }
 
-/* Journey Horizontal Rows */
+.flow-arrow {
+  color: var(--accent);
+  font-size: 13px;
+}
+
+/* Scroll-Drawn Champagne Journey Spine */
+.journey-spine {
+  position: relative;
+  padding-left: 34px;
+}
+
+.spine-track {
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--line);
+}
+
+.spine-fill {
+  width: 100%;
+  height: 100%;
+  background: #cfa978;
+  transform-origin: top center;
+  transform: scaleY(0.2);
+  transition: transform 0.15s ease-out;
+}
+
 .xp {
+  position: relative;
   display: grid;
-  grid-template-columns: 180px 1fr 1.4fr;
+  grid-template-columns: 165px 1fr 1.4fr;
   gap: 24px;
   padding: 26px 0;
   border-top: 1px solid var(--line);
@@ -244,6 +460,18 @@
 
 .xp:last-child {
   border-bottom: 1px solid var(--line);
+}
+
+.xp::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 32px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--inv-bg);
+  border: 2px solid #cfa978;
 }
 
 .xp h3 {
@@ -258,25 +486,17 @@
   line-height: 1.68;
 }
 
-@media (max-width: 860px) {
-  #home {
-    padding: 48px 0 56px;
-  }
-  .hb {
+@media (max-width: 900px) {
+  .hero-shell,
+  .stack-card,
+  .toolbox-bento {
     grid-template-columns: 1fr;
   }
-  .skl {
-    grid-template-columns: 1fr;
-    gap: 28px;
+  .stack-card {
+    position: static;
   }
   .xp {
     grid-template-columns: 1fr;
     gap: 6px;
-  }
-  .proj {
-    grid-template-columns: 38px 1fr;
-  }
-  .proj .proj-meta {
-    grid-column: 2;
   }
 }

@@ -6,8 +6,8 @@
   <title>Aabha Group Pvt. Ltd. — Arya Khanal</title>
   <meta name="description" content="Project case study: Aabha Group Pvt. Ltd. multi-division corporate website by Arya Khanal.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/base.css?v=5">
+  <link rel="stylesheet" href="../assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="../about.html">About</a>
           <a href="../contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -84,12 +85,24 @@
           <h2>One coherent brand system across four business divisions.</h2>
           <p>Organizing media, advertising, IT hardware, and consultancy services under a single clear navigation structure so corporate clients can inspect each division quickly.</p>
         </div>
-        <ul class="case-highlights">
-          <li><span>Media &amp; Advertising</span><strong>Divisions 01–02</strong></li>
-          <li><span>IT Hardware Solutions</span><strong>Division 03</strong></li>
-          <li><span>Consultancy Services</span><strong>Division 04</strong></li>
-          <li><span>Admin &amp; Upload Tools</span><strong>PHP · AI-assisted</strong></li>
-        </ul>
+        <div class="fan-row" data-demo="aabha">
+          <div class="fan-blade active" tabindex="0">
+            <span class="mono" style="color:var(--accent)">01</span>
+            <div><h4>Media</h4><p>Campaign production and corporate media coverage presented with clean editorial spacing.</p></div>
+          </div>
+          <div class="fan-blade" tabindex="0">
+            <span class="mono" style="color:var(--accent)">02</span>
+            <div><h4>Advertising</h4><p>Brand promotion and client ad showcases built with responsive component grids.</p></div>
+          </div>
+          <div class="fan-blade" tabindex="0">
+            <span class="mono" style="color:var(--accent)">03</span>
+            <div><h4>IT Hardware</h4><p>Structured product and infrastructure catalog integrated under the main navigation.</p></div>
+          </div>
+          <div class="fan-blade" tabindex="0">
+            <span class="mono" style="color:var(--accent)">04</span>
+            <div><h4>Consultancy &amp; PHP</h4><p>Advisory services paired with an AI-assisted PHP admin panel for uploads.</p></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -174,6 +187,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=5"></script>
 </body>
 </html>

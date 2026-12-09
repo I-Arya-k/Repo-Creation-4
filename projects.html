@@ -6,8 +6,8 @@
   <title>Projects — Arya Khanal</title>
   <meta name="description" content="Selected client and academic web development projects by Arya Khanal.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/base.css?v=5">
+  <link rel="stylesheet" href="assets/css/pages.css?v=5">
 </head>
 <body>
   <nav class="site-nav">
@@ -22,6 +22,7 @@
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
         </div>
+        <button class="cmd-btn" type="button" data-cmd-open aria-label="Open quick jump menu">Jump · Ctrl+K</button>
         <button class="theme-btn" type="button" data-theme-toggle>Dark</button>
         <button class="menu-btn" type="button" id="menu-open" aria-label="Open menu">Menu</button>
       </div>
@@ -51,7 +52,7 @@
         <span>Projects</span>
       </div>
       <h1 class="page-title">Selected <em>Projects</em></h1>
-      <p class="page-sub">Client websites and academic builds crafted with responsive HTML, CSS, JavaScript, and full-stack learning through ASP.NET Core and PHP.</p>
+      <p class="page-sub">Client websites and academic builds paired with interactive UI demos showing how each site’s actual sections work.</p>
     </div>
   </header>
 
@@ -67,84 +68,172 @@
         <span class="mono" id="proj-count" style="color:var(--mute)">Showing 4 of 4 projects</span>
       </div>
 
-      <div class="proj-grid">
-        <a class="proj-card" href="projects/shangri-la-globe-travels.html" data-category="client in-progress">
-          <div>
-            <div class="proj-card-top">
-              <span class="mono" style="color:var(--mute)">01 · 2025</span>
-              <span class="proj-badge">Client · In Progress</span>
+      <div class="proj-spread-list">
+        <!-- 01 Shangri-La -->
+        <article class="proj-spread" data-category="client in-progress">
+          <div class="proj-spread-info">
+            <div>
+              <div class="proj-card-top">
+                <span class="mono" style="color:var(--mute)">01 · 2025</span>
+                <span class="proj-badge">Client · In Progress</span>
+              </div>
+              <h2>Shangri-La Globe Travels</h2>
+              <p>Multi-page travel agency website featuring tour packages, travel services, and destination galleries. Responsive frontend and layouts built by me, paired with AI-assisted content panel and upload features.</p>
             </div>
-            <h2>Shangri-La Globe Travels</h2>
-            <p>Multi-page travel agency website featuring tour packages, travel services, and destination galleries. Responsive frontend and layouts built by me, paired with AI-assisted content panel and upload features.</p>
-          </div>
-          <div class="proj-card-foot">
-            <div class="tag-row">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">PHP (AI-assisted)</span>
+            <div class="proj-card-foot">
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">PHP (AI-assisted)</span>
+              </div>
+              <a class="btn sm p" href="projects/shangri-la-globe-travels.html">Case study ↗</a>
             </div>
-            <span class="mono" style="color:var(--accent)">Case study ↗</span>
           </div>
-        </a>
+          <div class="proj-spread-demo">
+            <div class="demo-deck" data-demo="shangrila">
+              <div class="deck-stage">
+                <div class="deck-stage-top mono"><span class="deck-tag">01 / Tour Packages</span><span>Interactive Deck</span></div>
+                <div>
+                  <h4>Package Catalog &amp; Itineraries</h4>
+                  <p>Multi-page tour layouts designed for clear browsing of routes, highlights, and pricing tiers across desktop and mobile.</p>
+                </div>
+              </div>
+              <div class="deck-controls">
+                <div class="deck-dots" aria-label="Slide selector">
+                  <button class="active" type="button" aria-label="Slide 1"></button>
+                  <button type="button" aria-label="Slide 2"></button>
+                  <button type="button" aria-label="Slide 3"></button>
+                  <button type="button" aria-label="Slide 4"></button>
+                </div>
+                <div class="deck-arrows">
+                  <button class="mini-btn" type="button" data-deck-prev>← Prev</button>
+                  <button class="mini-btn" type="button" data-deck-next>Next →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <a class="proj-card" href="projects/aabha-group.html" data-category="client in-progress">
-          <div>
-            <div class="proj-card-top">
-              <span class="mono" style="color:var(--mute)">02 · 2025</span>
-              <span class="proj-badge">Client · In Progress</span>
+        <!-- 02 Aabha Group -->
+        <article class="proj-spread reverse" data-category="client in-progress">
+          <div class="proj-spread-info">
+            <div>
+              <div class="proj-card-top">
+                <span class="mono" style="color:var(--mute)">02 · 2025</span>
+                <span class="proj-badge">Client · In Progress</span>
+              </div>
+              <h2>Aabha Group Pvt. Ltd.</h2>
+              <p>Multi-division corporate website covering media, advertising, IT hardware, and consultancy services. Built with responsive section architectures, interactive UI components, and AI-assisted admin uploads.</p>
             </div>
-            <h2>Aabha Group Pvt. Ltd.</h2>
-            <p>Multi-division corporate website covering media, advertising, IT hardware, and consultancy services. Built with responsive section architectures, interactive UI components, and AI-assisted admin uploads.</p>
-          </div>
-          <div class="proj-card-foot">
-            <div class="tag-row">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">PHP (AI-assisted)</span>
+            <div class="proj-card-foot">
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">PHP (AI-assisted)</span>
+              </div>
+              <a class="btn sm p" href="projects/aabha-group.html">Case study ↗</a>
             </div>
-            <span class="mono" style="color:var(--accent)">Case study ↗</span>
           </div>
-        </a>
+          <div class="proj-spread-demo">
+            <div class="fan-row" data-demo="aabha">
+              <div class="fan-blade active" tabindex="0">
+                <span class="mono" style="color:var(--accent)">01</span>
+                <div><h4>Media</h4><p>Campaign production and corporate media coverage presented with clean editorial spacing.</p></div>
+              </div>
+              <div class="fan-blade" tabindex="0">
+                <span class="mono" style="color:var(--accent)">02</span>
+                <div><h4>Advertising</h4><p>Brand promotion and client ad showcases built with responsive component grids.</p></div>
+              </div>
+              <div class="fan-blade" tabindex="0">
+                <span class="mono" style="color:var(--accent)">03</span>
+                <div><h4>IT Hardware</h4><p>Structured product and infrastructure catalog integrated under the main navigation.</p></div>
+              </div>
+              <div class="fan-blade" tabindex="0">
+                <span class="mono" style="color:var(--accent)">04</span>
+                <div><h4>Consultancy &amp; PHP</h4><p>Advisory services paired with an AI-assisted PHP admin panel for uploads.</p></div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <a class="proj-card" href="projects/edunexus.html" data-category="academic">
-          <div>
-            <div class="proj-card-top">
-              <span class="mono" style="color:var(--mute)">03 · Academic</span>
-              <span class="proj-badge">Academic Build</span>
+        <!-- 03 EduNexus -->
+        <article class="proj-spread" data-category="academic">
+          <div class="proj-spread-info">
+            <div>
+              <div class="proj-card-top">
+                <span class="mono" style="color:var(--mute)">03 · Academic</span>
+                <span class="proj-badge">Academic Build</span>
+              </div>
+              <h2>EduNexus</h2>
+              <p>Academic learning management system supporting course discovery, student enrollment, structured lessons, quizzes, and role-based access control. Developed with AI assistance as a full-stack learning project.</p>
             </div>
-            <h2>EduNexus</h2>
-            <p>Academic learning management system supporting course discovery, student enrollment, structured lessons, quizzes, and role-based access control. Developed with AI assistance as a full-stack learning project.</p>
-          </div>
-          <div class="proj-card-foot">
-            <div class="tag-row">
-              <span class="tag">ASP.NET Core MVC</span>
-              <span class="tag">C#</span>
-              <span class="tag">SQLite</span>
+            <div class="proj-card-foot">
+              <div class="tag-row">
+                <span class="tag">ASP.NET Core MVC</span>
+                <span class="tag">C#</span>
+                <span class="tag">SQLite</span>
+              </div>
+              <a class="btn sm p" href="projects/edunexus.html">Case study ↗</a>
             </div>
-            <span class="mono" style="color:var(--accent)">Case study ↗</span>
           </div>
-        </a>
+          <div class="proj-spread-demo">
+            <div class="lms-stepper" data-demo="edunexus">
+              <div class="lms-steps">
+                <button class="lms-step-btn active" type="button">01 Browse</button>
+                <button class="lms-step-btn" type="button">02 Enroll</button>
+                <button class="lms-step-btn" type="button">03 Quizzes</button>
+                <button class="lms-step-btn" type="button">04 Roles</button>
+              </div>
+              <div class="lms-screen">
+                <span class="mono lms-tag" style="color:var(--accent)">Step 01 · MVC Catalog</span>
+                <div>
+                  <h4>Browse Available Courses</h4>
+                  <p>Learners explore structured course listings rendered through ASP.NET Core MVC views and clean card hierarchy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
 
-        <a class="proj-card" href="projects/creative-nexus-club.html" data-category="academic">
-          <div>
-            <div class="proj-card-top">
-              <span class="mono" style="color:var(--mute)">04 · Academic</span>
-              <span class="proj-badge">Academic Build</span>
+        <!-- 04 Creative Nexus Club -->
+        <article class="proj-spread reverse" data-category="academic">
+          <div class="proj-spread-info">
+            <div>
+              <div class="proj-card-top">
+                <span class="mono" style="color:var(--mute)">04 · Academic</span>
+                <span class="proj-badge">Academic Build</span>
+              </div>
+              <h2>Creative Nexus Club</h2>
+              <p>Multi-page discovery website for exploring student clubs, events, and creative activities across Nepal, featuring clean navigation, interactive components, and mobile-first responsive layouts.</p>
             </div>
-            <h2>Creative Nexus Club</h2>
-            <p>Multi-page discovery website for exploring student clubs, events, and creative activities across Nepal, featuring clean navigation, interactive components, and mobile-first responsive layouts.</p>
-          </div>
-          <div class="proj-card-foot">
-            <div class="tag-row">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
+            <div class="proj-card-foot">
+              <div class="tag-row">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <a class="btn sm p" href="projects/creative-nexus-club.html">Case study ↗</a>
             </div>
-            <span class="mono" style="color:var(--accent)">Case study ↗</span>
           </div>
-        </a>
+          <div class="proj-spread-demo">
+            <div class="club-demo" data-demo="creativenexus">
+              <div class="club-filters">
+                <button class="mini-btn active" type="button" data-club-cat="all">All Activities</button>
+                <button class="mini-btn" type="button" data-club-cat="arts">Arts &amp; Design</button>
+                <button class="mini-btn" type="button" data-club-cat="tech">Tech &amp; Code</button>
+                <button class="mini-btn" type="button" data-club-cat="outdoor">Culture &amp; Events</button>
+              </div>
+              <div class="club-list">
+                <div class="club-pill-card" data-cat="arts"><strong>Visual Arts Studio</strong><span>Design &amp; sketching</span></div>
+                <div class="club-pill-card" data-cat="tech"><strong>Web Builders Guild</strong><span>Frontend &amp; code</span></div>
+                <div class="club-pill-card" data-cat="outdoor"><strong>Kathmandu Heritage Walk</strong><span>Culture &amp; events</span></div>
+                <div class="club-pill-card" data-cat="arts"><strong>Photography Circle</strong><span>Visual storytelling</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -173,7 +262,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/main.js?v=5"></script>
+  <script src="assets/js/pages.js?v=5"></script>
 </body>
 </html>

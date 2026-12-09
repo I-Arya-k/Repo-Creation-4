@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Khanal Portfolio — Subpages (Projects Filter & Contact Form)
+   Arya Khanal Portfolio — Subpages (Projects Filter & Contact Letter Preview)
    ========================================================================== */
 
 (function () {
@@ -7,10 +7,10 @@
 
   /* Projects Category Filter */
   var filterBtns = document.querySelectorAll("[data-filter]");
-  var cards = document.querySelectorAll(".proj-card[data-category]");
+  var spreads = document.querySelectorAll(".proj-spread[data-category]");
   var countEl = document.getElementById("proj-count");
 
-  if (filterBtns.length && cards.length) {
+  if (filterBtns.length && spreads.length) {
     filterBtns.forEach(function (btn) {
       btn.addEventListener("click", function () {
         var filter = btn.getAttribute("data-filter");
@@ -19,7 +19,7 @@
         });
 
         var shown = 0;
-        cards.forEach(function (card) {
+        spreads.forEach(function (card) {
           var cats = (card.getAttribute("data-category") || "").split(" ");
           var match = filter === "all" || cats.indexOf(filter) !== -1;
           card.classList.toggle("is-hidden", !match);
@@ -27,7 +27,7 @@
         });
 
         if (countEl) {
-          countEl.textContent = "Showing " + shown + " of " + cards.length + " projects";
+          countEl.textContent = "Showing " + shown + " of " + spreads.length + " projects";
         }
       });
     });
@@ -41,6 +41,7 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(email).then(function () {
           copyBtn.textContent = "Copied!";
+          if (window.PortfolioUI) window.PortfolioUI.toast("Copied mymailarya0@gmail.com");
           setTimeout(function () {
             copyBtn.textContent = "Copy email";
           }, 1800);
@@ -49,16 +50,37 @@
     });
   }
 
-  /* Interactive Contact Mailto Composer */
+  /* Interactive Contact Mailto Composer + Live Letter Preview */
   var form = document.getElementById("contact-form");
   var statusEl = document.getElementById("form-status");
+  var previewSubject = document.getElementById("lp-subject");
+  var previewBody = document.getElementById("lp-body");
+
   if (form) {
+    var nameIn = document.getElementById("c-name");
+    var emailIn = document.getElementById("c-email");
+    var topicIn = document.getElementById("c-topic");
+    var msgIn = document.getElementById("c-message");
+
+    function updateLetterPreview() {
+      if (!previewSubject || !previewBody) return;
+      var n = (nameIn.value || "Your Name").trim();
+      var t = (topicIn.value || "Client Website").trim();
+      var m = (msgIn.value || "Start typing your message to preview how your note will look...").trim();
+      previewSubject.textContent = "[Portfolio] " + t + " — " + n;
+      previewBody.textContent = m;
+    }
+
+    [nameIn, topicIn, msgIn].forEach(function (el) {
+      if (el) el.addEventListener("input", updateLetterPreview);
+    });
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var name = (document.getElementById("c-name").value || "").trim();
-      var email = (document.getElementById("c-email").value || "").trim();
-      var topic = (document.getElementById("c-topic").value || "Project Inquiry").trim();
-      var message = (document.getElementById("c-message").value || "").trim();
+      var name = (nameIn.value || "").trim();
+      var email = (emailIn.value || "").trim();
+      var topic = (topicIn.value || "Project Inquiry").trim();
+      var message = (msgIn.value || "").trim();
 
       if (!name || !email || !message) {
         if (statusEl) statusEl.textContent = "Please fill in your name, email, and message.";

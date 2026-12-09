@@ -6,20 +6,20 @@ Multi-page personal portfolio website for Arya Khanal, a Frontend Developer and 
 
 ```text
 Personal Portfolio/
-├── index.html                          # Landing page with loader, 3D silver/black card, tabs, UI previews, toolbox, timeline
-├── projects.html                       # Filterable overview of all client and academic projects with UI preview windows
-├── about.html                          # Profile, core principles, and education/experience timeline
-├── skills.html                         # Detailed breakdown of frontend, backend, languages, design, and AI tools with meters
+├── index.html                          # Landing page with loader, 3D silver/black card, focus lens, split-pane project stage
+├── projects.html                       # Filterable overview of all client and academic projects with custom SVG cover plates
+├── about.html                          # Profile, principles, hairline ledger stats, and education/experience timeline
+├── skills.html                         # Skills matrix with proficiency tiers and direct project links
 ├── contact.html                        # Direct contact channels, copy-email button, and interactive email composer
 ├── README.md                           # Project documentation
 ├── assets/
 │   ├── css/
-│   │   ├── base.css                    # Cool alabaster, silver, midnight slate, and cobalt palette; typography, nav, footer
-│   │   ├── home.css                    # Preloader curtain, hero dot-grid, 3D metallic silver/black card, tabs, timeline
-│   │   └── pages.css                   # Subpage heroes, project filters, case study banners, skill meters, contact form
+│   │   ├── base.css                    # Warm archival stone, charcoal, and terracotta palette; typography, masthead, ledger, covers
+│   │   ├── home.css                    # Preloader curtain, focus lens bar, 3D silver/black card, split-pane stage, specimen grid
+│   │   └── pages.css                   # Subpage heroes, project filters, case study banners, skill tier matrix, contact form
 │   └── js/
 │       ├── main.js                     # Theme switcher, Kathmandu NPT clock, and mobile menu drawer
-│       ├── home.js                     # Loader progress curtain, 3D card tilt and flip, ribbon text, interactive About tabs
+│       ├── home.js                     # Loader progress curtain, 3D card tilt and flip, focus lens switcher, split-pane stage
 │       └── pages.js                    # Project category filtering, copy-email helper, and mailto form composer
 └── projects/
     ├── shangri-la-globe-travels.html   # Case study: Shangri-La Globe Travels (Client Website)
@@ -30,22 +30,22 @@ Personal Portfolio/
 
 ## Design Highlights
 
-- **Palette**: Soft alabaster (`#f4f6fa`), brushed metallic silver gradients, deep midnight slate (`#141824`), and cobalt blue (`#3b5bdb` / `#748ffc`) across light and dark themes.
-- **Typography**: `Lora` for headings, `Plus Jakarta Sans` (`16.5px / 1.68` line height) for readable body text, and `JetBrains Mono` for compact technical labels.
-- **Interactive Frontend Craft**:
-  - Loading curtain with progress bar and percentage counter on the home page.
-  - 3D pointer-tilting and click-to-flip business card with a brushed silver front and dark obsidian back.
-  - Switchable About tabs (`Developer`, `Education`, `AI & Full-Stack Path`).
-  - Custom CSS UI preview windows inside project cards on both `index.html` and `projects.html`.
-  - Skill proficiency meters on `skills.html` and vertical timeline cards on the home page.
+- **Editorial Monograph Aesthetic**: Warm archival stone (`#edeae2`), inkwell charcoal (`#1f2226`), burnished terracotta (`#a84b31`), and smoked graphite (`#1b1f23`) across light and dark modes.
+- **Reading-First Typography**: `Newsreader` for editorial headings, `Plus Jakarta Sans` (`16.5px / 1.7` line height) for body copy, and `IBM Plex Mono` for compact folio stamps.
+- **Bespoke Frontend Craft**:
+  - Loading curtain with hairline progress rule and numeral counter on `index.html`.
+  - 3D pointer-tilting and click-to-flip business card with a brushed silver front and matte black back.
+  - Tactile Hero Focus Lens switcher (`Frontend`, `Client Builds`, `Full-Stack Study`).
+  - Interactive Split-Pane Project Stage on `index.html` with live-updating custom SVG geometric cover plates (`Contour & Itinerary`, `Four Divisions Grid`, `Modular Curriculum`, `Radial Club Map`).
+  - Hairline ledger stats and bordered specimen grid instead of generic cards or progress bars.
 
 ## Pages Overview
 
-- **Home (`index.html`)**: Showcases the loader, hero with interactive 3D silver/black card, tabbed About summary, UI-preview project cards, toolbox tags, connected timeline, and contact section.
-- **Projects (`projects.html`)**: Filterable showcase (`All`, `Client Work`, `Academic`, `In Progress`) linking to each case study in `projects/`.
+- **Home (`index.html`)**: Combines the loader, 3D silver/black card, Focus Lens hero, folio note ledger, Split-Pane Project Stage, specimen toolbox grid, journey table, and contact band.
+- **Projects (`projects.html`)**: Filterable index (`All`, `Client Work`, `Academic`, `In Progress`) featuring custom SVG cover plates linking to each case study in `projects/`.
 - **Individual Project Pages (`projects/*.html`)**: Dedicated case study pages detailing project scope, role, deliverables, tech stack, learnings, and project switcher navigation.
 - **About (`about.html`)**: Covers personal background, principles, and education/client timeline.
-- **Skills (`skills.html`)**: Organizes technical skills with progress meters and direct links to the projects where each technology is applied.
+- **Skills (`skills.html`)**: Organizes technical skills by proficiency tier (`Core`, `Working`, `Basic`, `Learning`, `Academic`) and links directly to the projects where each skill is used.
 - **Contact (`contact.html`)**: Provides direct email, phone, GitHub, LinkedIn, live Kathmandu time (NPT), and a form that composes a pre-filled `mailto:` message.
 
 ## Running Locally

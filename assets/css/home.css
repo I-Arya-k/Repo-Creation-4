@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Arya Khanal Portfolio — Home Page (Loader, 3D Silver/Black Card, Showcases)
+   Arya Khanal Portfolio — Home Page (Editorial Monograph + Interactive Stage)
    ========================================================================== */
 
 /* Loader Curtain */
@@ -7,12 +7,12 @@
   position: fixed;
   inset: 0;
   z-index: 250;
-  background: #10141f;
-  color: #e8edf7;
+  background: #171a1e;
+  color: #ebe8df;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: calc(env(safe-area-inset-top, 0px) + 28px) 28px 32px;
+  padding: calc(env(safe-area-inset-top, 0px) + 28px) 28px 34px;
   transition: transform 0.85s cubic-bezier(0.77, 0, 0.18, 1);
 }
 
@@ -25,79 +25,71 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: #9ba5bc;
+  color: #999ea6;
+  border-bottom: 1px solid rgba(235, 232, 223, 0.14);
+  padding-bottom: 14px;
 }
 
 .ld-bottom {
   display: grid;
-  gap: 14px;
+  gap: 16px;
 }
 
 .ld-bar {
   width: 100%;
-  height: 2px;
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 999px;
+  height: 1px;
+  background: rgba(235, 232, 223, 0.18);
   overflow: hidden;
 }
 
 .ld-fill {
   width: 0%;
   height: 100%;
-  background: linear-gradient(90deg, #94a3b8, #748ffc);
+  background: #d97757;
   transition: width 0.08s linear;
 }
 
 #ld .n {
-  font: 500 clamp(58px, 12vw, 136px) Lora, Georgia, serif;
-  line-height: 0.9;
+  font: 400 clamp(64px, 14vw, 150px) Newsreader, Georgia, serif;
+  line-height: 0.88;
   letter-spacing: -0.04em;
   align-self: flex-end;
-  background: linear-gradient(135deg, #f8fafc, #94a3b8);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #ebe8df;
 }
 
-/* Hero with subtle architectural dot-grid */
+/* Architectural Hero Split */
 .hero {
-  padding: 76px 0 68px;
-  position: relative;
-  background-image: radial-gradient(var(--line) 1px, transparent 1px);
-  background-size: 24px 24px;
+  padding: 68px 0 64px;
+  border-bottom: 1px solid var(--line);
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.9fr;
-  gap: 48px;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 52px;
   align-items: center;
 }
 
-.eyebrow {
-  display: inline-flex;
+.hero-kicker {
+  display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  gap: 12px;
   margin-bottom: 18px;
+  color: var(--mute);
 }
 
-.eyebrow::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
+.hero-kicker i {
+  display: inline-block;
+  width: 28px;
+  height: 1px;
   background: var(--accent);
 }
 
 .hero h1 {
-  font-size: clamp(38px, 5.2vw, 60px);
-  line-height: 1.1;
-  font-weight: 500;
-  margin-bottom: 18px;
+  font-size: clamp(42px, 5.8vw, 68px);
+  line-height: 1.04;
+  font-weight: 400;
+  margin-bottom: 20px;
 }
 
 .hero h1 em {
@@ -105,31 +97,48 @@
   color: var(--accent);
 }
 
+/* Tactile Focus Lens Switcher */
+.lens-bar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.lens-btn {
+  border: none;
+  border-right: 1px solid var(--line);
+  background: transparent;
+  color: var(--mute);
+  padding: 7px 14px;
+  cursor: pointer;
+  font: 500 11.5px "IBM Plex Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lens-btn:last-child {
+  border-right: none;
+}
+
+.lens-btn.active {
+  background: var(--fg);
+  color: var(--bg);
+}
+
 .lead {
   color: var(--mute);
-  margin: 0 0 28px;
-  font-size: 17px;
+  margin: 0 0 26px;
+  font-size: 16.5px;
   line-height: 1.72;
   max-width: 52ch;
+  min-height: 56px;
 }
 
-.hero-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 18px;
-}
-
-.hero-chips span {
-  padding: 5px 12px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  font-size: 12px;
-  color: var(--mute);
-}
-
-/* 3D Interactive Metallic Silver & Obsidian Card */
+/* 3D Interactive Metallic Silver & Sleek Black Card */
 .scene {
   perspective: 1100px;
   display: flex;
@@ -141,7 +150,7 @@
   --rx: 0deg;
   --ry: 0deg;
   --f: 0deg;
-  width: min(410px, 100%);
+  width: min(400px, 100%);
   aspect-ratio: 1.62;
   position: relative;
   transform-style: preserve-3d;
@@ -159,29 +168,29 @@
   inset: 0;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
-  border-radius: 18px;
+  border-radius: 12px;
   padding: 24px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 0 24px 54px rgba(15, 23, 42, 0.22);
+  box-shadow: 0 24px 48px rgba(20, 22, 26, 0.2);
 }
 
 /* Brushed Metallic Silver Front */
 .fc.f {
   background:
-    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.72), transparent 52%),
-    linear-gradient(135deg, #f1f5f9 0%, #d8e0ea 38%, #bfc9d8 72%, #e2e8f0 100%);
-  color: #141824;
-  border: 1px solid rgba(255, 255, 255, 0.75);
+    radial-gradient(circle at var(--mx, 30%) var(--my, 20%), rgba(255, 255, 255, 0.78), transparent 52%),
+    linear-gradient(135deg, #eceff2 0%, #cfd5dc 36%, #b4bcc6 70%, #dfe3e8 100%);
+  color: #181b20;
+  border: 1px solid rgba(255, 255, 255, 0.8);
 }
 
-/* Sleek Deep Black Back */
+/* Sleek Matte Black Back */
 .fc.b {
   background:
-    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(116, 143, 252, 0.16), transparent 55%),
-    linear-gradient(145deg, #161922 0%, #0b0d12 100%);
-  color: #edf1f8;
+    radial-gradient(circle at var(--mx, 70%) var(--my, 30%), rgba(217, 119, 87, 0.14), transparent 55%),
+    linear-gradient(145deg, #17191c 0%, #0b0c0e 100%);
+  color: #ece9e0;
   border: 1px solid rgba(255, 255, 255, 0.14);
   transform: rotateY(180deg);
   font-size: 14px;
@@ -194,29 +203,29 @@
 }
 
 .fc .ak {
-  font: italic 500 44px Lora, Georgia, serif;
+  font: italic 400 46px Newsreader, Georgia, serif;
   line-height: 0.85;
-  color: #1e293b;
+  color: #1f2329;
 }
 
 .fc .nm {
-  font: 500 26px Lora, Georgia, serif;
-  line-height: 1.15;
+  font: 400 28px Newsreader, Georgia, serif;
+  line-height: 1.1;
 }
 
-.fc-chip {
-  width: 38px;
-  height: 26px;
-  border-radius: 6px;
-  border: 1px solid rgba(20, 24, 36, 0.22);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.75), rgba(148, 163, 184, 0.45));
+.fc-engraving {
+  width: 34px;
+  height: 22px;
+  border: 1px solid rgba(24, 27, 32, 0.35);
+  border-radius: 3px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(148, 155, 165, 0.45));
 }
 
 .fc.b .card-back-rows {
   display: grid;
-  gap: 6px;
+  gap: 5px;
   font-size: 13.5px;
-  color: #cbd5e1;
+  color: #d4d0c7;
 }
 
 .hint {
@@ -225,261 +234,198 @@
   text-align: center;
 }
 
-/* Subtle Ribbon Strip */
-.ribbon {
-  overflow: hidden;
-  white-space: nowrap;
-  padding: 14px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--mute);
-  font: 500 13px "JetBrains Mono", ui-monospace, monospace;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.ribbon-track {
-  display: inline-block;
-  animation: ribbon-scroll 40s linear infinite;
-}
-
-@keyframes ribbon-scroll {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-/* Interactive About Tabs */
-.tab-bar {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 5px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  margin-bottom: 24px;
-}
-
-.tab-btn {
-  padding: 7px 16px;
-  border-radius: 999px;
-  border: none;
-  background: transparent;
-  color: var(--inv-mute);
-  cursor: pointer;
-  font: 500 13px "Plus Jakarta Sans", Inter, sans-serif;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.tab-btn.active {
-  background: #748ffc;
-  color: #0c0f16;
-}
-
-.tab-panel {
-  display: none;
-}
-
-.tab-panel.active {
-  display: block;
-}
-
-/* Showcase Project Cards with Mini UI Mockups */
-.work-grid {
+/* Editorial Pull-Quote Spread (About) */
+.about-spread {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 26px;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 44px;
+  align-items: start;
 }
 
-.work-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  overflow: hidden;
-  text-decoration: none;
-  box-shadow: var(--shadow-sm);
-  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+.about-copy p {
+  margin: 0 0 16px;
+  color: var(--inv-mute);
+  line-height: 1.72;
 }
 
-.work-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
+/* Creative Split-Pane Interactive Project Stage */
+.stage-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: start;
 }
 
-.work-preview {
-  padding: 18px 20px;
+.stage-index {
+  border-top: 1px solid var(--line);
+}
+
+.stage-item {
+  display: grid;
+  grid-template-columns: 42px 1fr auto;
+  gap: 14px;
+  align-items: baseline;
+  padding: 22px 14px;
   border-bottom: 1px solid var(--line);
-  background: var(--surface-alt);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
 }
 
-.work-card-body {
+.stage-item:hover,
+.stage-item.active {
+  background: var(--surface);
+  padding-left: 20px;
+}
+
+.stage-item.active h3 {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.stage-item h3 {
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.18;
+  transition: color 0.2s ease;
+}
+
+.stage-item-mobile-desc {
+  display: none;
+  grid-column: 2 / 4;
+  margin: 6px 0 0;
+  color: var(--mute);
+  font-size: 14.5px;
+}
+
+.stage-panel {
+  position: sticky;
+  top: 84px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.stage-panel-body {
   padding: 24px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  justify-content: space-between;
 }
 
-.work-card-meta {
+.stage-panel-meta {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
   margin-bottom: 12px;
+  color: var(--mute);
 }
 
-.work-badge {
-  display: inline-block;
-  padding: 4px 10px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  border-radius: 999px;
-  font: 500 11px "JetBrains Mono", ui-monospace, monospace;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+.stage-panel h3 {
+  font-size: 28px;
+  line-height: 1.15;
+  margin-bottom: 10px;
 }
 
-.work-card h3 {
-  font-size: 24px;
-  line-height: 1.25;
-  margin-bottom: 8px;
-}
-
-.work-card p {
+.stage-panel p {
   margin: 0 0 18px;
   color: var(--mute);
   font-size: 15px;
-  line-height: 1.65;
+  line-height: 1.68;
 }
 
-.work-card-foot {
-  padding-top: 14px;
+.stage-panel-foot {
+  padding-top: 16px;
   border-top: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   flex-wrap: wrap;
-  font-size: 12.5px;
-  color: var(--mute);
 }
 
-.work-card-foot strong {
-  color: var(--accent);
-  font-weight: 600;
-}
-
-/* Toolbox Grid on Home */
-.skl {
+/* Specimen Grid (Toolbox on Home) */
+.specimen-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
 }
 
-.skl-card {
-  padding: 22px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  transition: border-color 0.2s ease, transform 0.2s ease;
-}
-
-.skl-card:hover {
-  border-color: #748ffc;
-  transform: translateY(-2px);
-}
-
-.skl-card-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 12px;
-  padding-bottom: 10px;
+.specimen-cell {
+  padding: 26px 24px;
+  border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  transition: background-color 0.2s ease;
 }
 
-.skl-card h3 {
-  font-size: 20px;
+.specimen-cell:hover {
+  background: rgba(255, 255, 255, 0.03);
 }
 
-.skl-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.skl-tags span {
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  font-size: 13px;
-  color: var(--inv-fg);
-}
-
-/* Journey Timeline on Home */
-.timeline-list {
-  position: relative;
-  padding-left: 26px;
-  border-left: 1.5px solid var(--line);
-  display: grid;
-  gap: 24px;
-}
-
-.xp-card {
-  position: relative;
-  padding: 22px 24px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  box-shadow: var(--shadow-sm);
-}
-
-.xp-card::before {
-  content: "";
-  position: absolute;
-  left: -33px;
-  top: 26px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--accent);
-  border: 2px solid var(--bg);
-}
-
-.xp-card-top {
+.specimen-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
+  margin-bottom: 12px;
 }
 
-.xp-card h3 {
-  font-size: 21px;
+.specimen-head h3 {
+  font-size: 22px;
 }
 
-.xp-card p {
+.specimen-list {
+  color: var(--inv-mute);
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+
+.specimen-note {
+  font-size: 11px;
+  color: #e28768;
+}
+
+/* Journey Editorial Rows */
+.journey-table {
+  border-top: 1px solid var(--line);
+}
+
+.journey-row {
+  display: grid;
+  grid-template-columns: 170px 1fr 1.4fr;
+  gap: 24px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.journey-row h3 {
+  font-size: 23px;
+  line-height: 1.25;
+}
+
+.journey-row p {
   margin: 0;
   color: var(--mute);
   font-size: 15.5px;
   line-height: 1.68;
 }
 
-@media (max-width: 880px) {
+@media (max-width: 900px) {
   .hero {
-    padding: 48px 0;
+    padding: 44px 0;
   }
   .hero-grid,
-  .work-grid,
-  .skl {
+  .about-spread,
+  .stage-layout,
+  .specimen-grid {
     grid-template-columns: 1fr;
+  }
+  .stage-panel {
+    display: none;
+  }
+  .stage-item-mobile-desc {
+    display: block;
+  }
+  .journey-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 }
